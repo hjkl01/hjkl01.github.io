@@ -7,7 +7,7 @@ sidebar_label: AI
 
 # AI
 
-本分类共 **479** 个项目。
+本分类共 **481** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -21,6 +21,7 @@ sidebar_label: AI
 | [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | ![Stars](https://img.shields.io/github/stars/aws/agent-toolkit-for-aws?style=social) | 为AI编码代理提供AWS工具、技能与护栏，助其在AWS上构建、部署及管理应用。 |
 | [uzu](https://github.com/trymirai/uzu) | ![Stars](https://img.shields.io/github/stars/trymirai/uzu?style=social) | 高性能AI推理引擎，支持本地部署，实现零延迟、数据隐私保护和零推理成本。 |
 | [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | ![Stars](https://img.shields.io/github/stars/guillaumemeyer/watermarks-remover?style=social) | 工具用于从文本和文件中移除多家AI厂商的溯源水印与元数据。 |
+| [ag-ui](https://github.com/ag-ui-protocol/ag-ui) | ![Stars](https://img.shields.io/github/stars/ag-ui-protocol/ag-ui?style=social) | AG-UI是开放协议，通过双向事件流连接任意AI智能体与前端应用，实现跨框架标准化通信。 |
 | [AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API) | ![Stars](https://img.shields.io/github/stars/justlovemaki/AIClient-2-API?style=social) | 将客户端专属大模型API转换为OpenAI兼容接口，支持多协议智能转换与账户池管理。 |
 | [herdr](https://github.com/herdrdev/herdr) | ![Stars](https://img.shields.io/github/stars/herdrdev/herdr?style=social) | 多机编码代理终端管理器，断连保活、恢复布局、多机统一窗口与代理会话监控。 |
 | [open-ontologies](https://github.com/fabio-rovai/open-ontologies) | ![Stars](https://img.shields.io/github/stars/fabio-rovai/open-ontologies?style=social) | 本工具规划本体变更，生成可独立验证的推导证明，支持多种推理与校验。 |
@@ -32,6 +33,7 @@ sidebar_label: AI
 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | ![Stars](https://img.shields.io/github/stars/google/elephant-goldfish-model?style=social) | 开源AI插件，以大象持上下文起草规格，金鱼无记忆评审，辅助软件设计与审查。 |
 | [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | ![Stars](https://img.shields.io/github/stars/mukul975/Anthropic-Cybersecurity-Skills?style=social) | 开源网络安全技能库，为 AI 代理提供结构化安全知识，支持威胁检测、取证分析和事件响应等工作流程。 |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | ![Stars](https://img.shields.io/github/stars/milind-soni/OpenMausBot?style=social) | 开源聊天式AI助手，支持本地多智能体协作，连接应用与云电脑 |
+| [openworker](https://github.com/andrewyng/openworker) | ![Stars](https://img.shields.io/github/stars/andrewyng/openworker?style=social) | 桌面AI助手与Harness SDK，本地运行任务并支持权限管控及沙箱安全。 |
 | [thinkrail](https://github.com/JetBrains/thinkrail) | ![Stars](https://img.shields.io/github/stars/JetBrains/thinkrail?style=social) | ThinkRail是智能IDE，基于编码代理，提供隔离工作区、规范管理、技能扩展，助力高效并行开发与项目知识沉淀。 |
 | [AntigravityManager](https://github.com/Draculabo/AntigravityManager) | ![Stars](https://img.shields.io/github/stars/Draculabo/AntigravityManager?style=social) | Antigravity Manager 是一款专业多账号管理工具，用于批量管理 Google Gemini 和 Claude AI 账号，支持智能自动切换、实时配额监控及本地 API 代理服务。 |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | ![Stars](https://img.shields.io/github/stars/AstrBotDevs/AstrBot?style=social) | 开源一站式AI聊天机器人平台，集成多平台IM，支持大模型对话、Agent、插件扩展和知识库。 |

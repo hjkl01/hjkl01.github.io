@@ -7,7 +7,7 @@ sidebar_label: android
 
 # android
 
-本分类共 **27** 个项目。
+本分类共 **28** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -40,3 +40,4 @@ sidebar_label: android
 | [waydroid](https://github.com/waydroid/waydroid) | ![Stars](https://img.shields.io/github/stars/waydroid/waydroid?style=social) | Waydroid在Linux系统上通过容器技术运行完整Android系统，让Linux平台可直接使用Android应用。 |
 | [lamda](https://github.com/rev1si0n/lamda) | ![Stars](https://img.shields.io/github/stars/rev1si0n/lamda?style=social) | FIRERPA 是全能 Android 设备控制平台，集成远程桌面、UI 自动化、网络抓包、Frida 逆向及 AI 代理等能力。 |
 | [hooker](https://github.com/CreditTone/hooker) | ![Stars](https://img.shields.io/github/stars/CreditTone/hooker?style=social) | hooker是基于Frida的安卓逆向工具，提供SSL绕过、webserver注入和自动化hook脚本生成等核心功能。 |
+| [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | ![Stars](https://img.shields.io/github/stars/Eynnzerr/TelemetryCleaner?style=social) | 检测并管理国行Android预置的运营商遥测组件，支持查看状态、权限管理及卸载恢复。 |

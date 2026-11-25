@@ -7,13 +7,14 @@ sidebar_label: testing
 
 # testing
 
-本分类共 **27** 个项目。
+本分类共 **28** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
 | [e2e](https://github.com/tester-army/e2e) | ![Stars](https://img.shields.io/github/stars/tester-army/e2e?style=social) | AI驱动端到端测试框架，用自然语言描述目标，智能体自动操作并验证web和移动应用。 |
+| [PyRIT](https://github.com/microsoft/PyRIT) | ![Stars](https://img.shields.io/github/stars/microsoft/PyRIT?style=social) | AI红队测试工具，通过自动化扫描和自适应攻击识别生成式AI系统的安全漏洞。 |
 | [sliver](https://github.com/BishopFox/sliver) | ![Stars](https://img.shields.io/github/stars/BishopFox/sliver?style=social) | Sliver 是开源跨平台红队框架，支持 C2 通信和多种后渗透能力。 |
 | [httprunner](https://github.com/httprunner/httprunner) | ![Stars](https://img.shields.io/github/stars/httprunner/httprunner?style=social) | HttpRunner是通用智能自动化测试框架，支持UI自动化、接口测试与性能测试。 |
 | [scan4all](https://github.com/hktalent/scan4all) | ![Stars](https://img.shields.io/github/stars/hktalent/scan4all?style=social) | 集成扫描、漏洞检测、弱密码爆破的一站式自动化渗透测试工具。 |

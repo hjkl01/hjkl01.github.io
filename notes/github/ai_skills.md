@@ -7,7 +7,7 @@ sidebar_label: ai_skills
 
 # ai_skills
 
-本分类共 **44** 个项目。
+本分类共 **46** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -16,7 +16,9 @@ sidebar_label: ai_skills
 | [Claude-Red](https://github.com/SnailSploit/Claude-Red) | ![Stars](https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=social) | 为Claude提供78项攻防安全技能，使其按场景加载专业知识，成为上下文感知的红队操作工具。 |
 | [skills](https://github.com/higgsfield-ai/skills) | ![Stars](https://img.shields.io/github/stars/higgsfield-ai/skills?style=social) | 支持AI智能体调用多模态模型生成图视频及品牌资产，提供一键建站部署，满足全流程视觉创意需求。 |
 | [cc-skills-golang](https://github.com/samber/cc-skills-golang) | ![Stars](https://img.shields.io/github/stars/samber/cc-skills-golang?style=social) | 为AI编程助手提供Go语言专项技能集，覆盖风格、测试及性能，助其按需加载专业知识，提升开发质量。 |
+| [claude-code-templates](https://github.com/davila7/claude-code-templates) | ![Stars](https://img.shields.io/github/stars/davila7/claude-code-templates?style=social) | 开源组件目录，一键安装Claude Code技能、代理及命令，支持搜索与组合配置。 |
 | [skills](https://github.com/scenario-labs/skills) | ![Stars](https://img.shields.io/github/stars/scenario-labs/skills?style=social) | 教AI编程助手通过Scenario平台生成图像、视频、音频、3D资产等生产级创意内容，并操控主流游戏引擎与DCC软件。 |
+| [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ![Stars](https://img.shields.io/github/stars/ComposioHQ/awesome-claude-skills?style=social) | 百炼Skill库收录超千个Claude技能，覆盖文档、开发、数据及SaaS自动化，赋能AI代理处理真实任务。 |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | ![Stars](https://img.shields.io/github/stars/kajisho5/ffmpeg-skill?style=social) | 本地视频剪辑工具，助AI代理免云完成FFmpeg处理与验证。 |
 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | ![Stars](https://img.shields.io/github/stars/cloudflare/security-audit-skill?style=social) | 将AI编码Agent转化为安全审计员，通过多阶段流程自动发现并验证代码漏洞。 |
 | [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | ![Stars](https://img.shields.io/github/stars/anthropics/knowledge-work-plugins?style=social) | 基于 Claude 的工作角色插件集合，为不同职能提供专业技能、工具连接和自动化命令，助力高效完成专业工作。 |

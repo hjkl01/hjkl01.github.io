@@ -7,12 +7,13 @@ sidebar_label: ai_media
 
 # ai_media
 
-本分类共 **34** 个项目。
+本分类共 **35** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [supoclip](https://github.com/FujiwaraChoki/supoclip) | ![Stars](https://img.shields.io/github/stars/FujiwaraChoki/supoclip?style=social) | 开源AI视频剪辑工具，自动识别长视频高光，生成带字幕和标题的竖屏短视频，支持自托管无水印。 |
 | [ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | ![Stars](https://img.shields.io/github/stars/ace-step/ACE-Step-1.5?style=social) | ACE-Step 是一款高效开源音乐生成模型，可在消费级硬件上快速生成商业级质量音乐，支持精准风格控制与编辑。 |
 | [jasna](https://github.com/Kruk2/jasna) | ![Stars](https://img.shields.io/github/stars/Kruk2/jasna?style=social) | Jasna 是免费 GPU 加速的马赛克恢复工具，支持视频和图像。 |
 | [KittenTTS](https://github.com/KittenML/KittenTTS) | ![Stars](https://img.shields.io/github/stars/KittenML/KittenTTS?style=social) | 开源语音合成库，支持免微调声线克隆、多语言及情感控制，CPU实时运行。 |

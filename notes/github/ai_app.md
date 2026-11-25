@@ -7,7 +7,7 @@ sidebar_label: ai_app
 
 # ai_app
 
-本分类共 **54** 个项目。
+本分类共 **55** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -15,6 +15,7 @@ sidebar_label: ai_app
 | --- | --- | --- |
 | [astryx](https://github.com/meta/astryx) | ![Stars](https://img.shields.io/github/stars/meta/astryx?style=social) | Astryx是开源设计系统，提供可定制组件，支持人类与AI协同开发，基于React。 |
 | [Codync](https://github.com/leepokai/Codync) | ![Stars](https://img.shields.io/github/stars/leepokai/Codync?style=social) | Codync 将本地编程助手转为持久化机器人，支持从手机或终端远程管理对话与审批。 |
+| [univer](https://github.com/dream-num/univer) | ![Stars](https://img.shields.io/github/stars/dream-num/univer?style=social) | Univer是开源办公SDK，提供表格与文档编辑、公式计算及协作能力，支持嵌入应用或连接AI智能体。 |
 | [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | ![Stars](https://img.shields.io/github/stars/Asymptote-Labs/agent-beacon?style=social) | Beacon是编码AI代理的记忆层，跨工具捕获会话历史，将有效工作流和调试经验转化为可复用的共享知识。 |
 | [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ![Stars](https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=social) | OpenSandbox为AI应用提供隔离沙箱环境，支持代码执行、命令运行、文件管理及浏览器操作，可在Docker和Kubernetes上统一部署。 |
 | [ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | ![Stars](https://img.shields.io/github/stars/Renhuai123/ziwei-doushu?style=social) | 开源紫微斗数排盘引擎与解读数据集，提供完整排盘算法、古籍数据及百万级命盘解读，支持传统命理分析。 |
