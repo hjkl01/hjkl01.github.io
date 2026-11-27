@@ -7,7 +7,7 @@ sidebar_label: crawling
 
 # crawling
 
-本分类共 **60** 个项目。
+本分类共 **61** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -73,3 +73,4 @@ sidebar_label: crawling
 | [mitmproxy](https://github.com/mitmproxy/mitmproxy) | ![Stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social) | mitmproxy 是支持 SSL/TLS 的交互式代理工具，可拦截调试 HTTP 和 WebSocket 流量 |
 | [proxypin](https://github.com/wanghongenpin/proxypin) | ![Stars](https://img.shields.io/github/stars/wanghongenpin/proxypin?style=social) | 开源 HTTP(S) 流量抓包工具，支持拦截、检查与重写网络请求。 |
 | [selenium-wire](https://github.com/wkeeling/selenium-wire) | ![Stars](https://img.shields.io/github/stars/wkeeling/selenium-wire?style=social) | Selenium Wire 扩展 Selenium，可捕获并拦截浏览器发出的 HTTP/HTTPS 请求，支持动态修改请求和响应。 |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | ![Stars](https://img.shields.io/github/stars/h4ckf0r0day/obscura?style=social) | Rust编写的轻量级无头浏览器，支持网页抓取和AI代理自动化，兼容Puppeteer/Playwright。 |

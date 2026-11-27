@@ -7,7 +7,7 @@ sidebar_label: github
 
 # github
 
-本分类共 **285** 个项目。
+本分类共 **286** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -298,3 +298,4 @@ sidebar_label: github
 | [zephyr](https://github.com/zephyrproject-rtos/zephyr) | ![Stars](https://img.shields.io/github/stars/zephyrproject-rtos/zephyr?style=social) | Zephyr 是面向资源受限设备的可扩展实时操作系统，支持多架构与内置安全，适用于物联网嵌入式设备开发。 |
 | [zizmor](https://github.com/zizmorcore/zizmor) | ![Stars](https://img.shields.io/github/stars/zizmorcore/zizmor?style=social) | zizmor是CI/CD静态安全分析工具，可检测模板注入、凭证泄露等安全隐患。 |
 | [opentui](https://github.com/sst/opentui) | ![Stars](https://img.shields.io/github/stars/sst/opentui?style=social) | 终端 UI 库，用 Zig 实现，支持 TypeScript/React/Solid，提供 flexbox 布局和多媒体渲染能力 |
+| [velxio](https://github.com/davidmonterocrespo24/velxio) | ![Stars](https://img.shields.io/github/stars/davidmonterocrespo24/velxio?style=social) | 浏览器端嵌入式多板仿真器，支持Arduino、ESP32等，可编写并运行代码与电路交互。 |

@@ -7,7 +7,7 @@ sidebar_label: shell
 
 # shell
 
-本分类共 **40** 个项目。
+本分类共 **41** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -53,3 +53,4 @@ sidebar_label: shell
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | ![Stars](https://img.shields.io/github/stars/ajeetdsouza/zoxide?style=social) | 智能目录跳转工具，自动记录常用目录，通过关键词快速导航到目标文件夹。 |
 | [lazyssh](https://github.com/Adembc/lazyssh) | ![Stars](https://img.shields.io/github/stars/Adembc/lazyssh?style=social) | 终端交互式 SSH 管理器，可视化浏览管理服务器并快速连接。 |
 | [termshot](https://github.com/homeport/termshot) | ![Stars](https://img.shields.io/github/stars/homeport/termshot?style=social) | 读取终端输出并生成带ANSI色彩和窗口样式的高保真截图 |
+| [trash-cli](https://github.com/andreafrancia/trash-cli) | ![Stars](https://img.shields.io/github/stars/andreafrancia/trash-cli?style=social) | 命令行回收站工具，支持安全删除、恢复与清理文件，替代危险 rm 操作，防止误删。 |

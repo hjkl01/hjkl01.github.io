@@ -7,7 +7,7 @@ sidebar_label: macos
 
 # macos
 
-本分类共 **24** 个项目。
+本分类共 **25** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -37,3 +37,4 @@ sidebar_label: macos
 | [vphone-cli](https://github.com/Lakr233/vphone-cli) | ![Stars](https://img.shields.io/github/stars/Lakr233/vphone-cli?style=social) | 在Apple Silicon Mac上运行虚拟iPhone，用于安全研究、逆向工程与调试。 |
 | [whatcable](https://github.com/darrylmorley/whatcable) | ![Stars](https://img.shields.io/github/stars/darrylmorley/whatcable?style=social) | Mac菜单栏工具，识别USB-C线缆规格并诊断充电慢的原因。 |
 | [zerobrew](https://github.com/lucasgelfond/zerobrew) | ![Stars](https://img.shields.io/github/stars/lucasgelfond/zerobrew?style=social) | zerobrew 是为 Homebrew 打造的性能优化工具，利用内容寻址存储和 APFS 克隆技术，使包安装速度提升数倍。 |
+| [sill](https://github.com/Saffsanity/sill) | ![Stars](https://img.shields.io/github/stars/Saffsanity/sill?style=social) | 将Mac窗口或桌面以HEVC视频串流至iPhone或iPad，支持触控、键盘等输入，本地直连无服务器。 |

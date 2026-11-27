@@ -7,7 +7,7 @@ sidebar_label: desktop
 
 # desktop
 
-本分类共 **20** 个项目。
+本分类共 **23** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -33,3 +33,6 @@ sidebar_label: desktop
 | [Mouser](https://github.com/TomBadash/Mouser) | ![Stars](https://img.shields.io/github/stars/TomBadash/Mouser?style=social) | Mouser是一款本地运行的开源Logitech鼠标重映射工具，替代官方Options+软件。 |
 | [pyautogui](https://github.com/asweigart/pyautogui) | ![Stars](https://img.shields.io/github/stars/asweigart/pyautogui?style=social) | 跨平台 GUI 自动化库，可编程控制鼠标和键盘，实现图形界面自动化操作。 |
 | [screenity](https://github.com/alyssaxuu/screenity) | ![Stars](https://img.shields.io/github/stars/alyssaxuu/screenity?style=social) | Screenity 是免费隐私友好的屏幕录制工具，支持无限录制、标注及视频编辑。 |
+| [snow-shot](https://github.com/mg-chao/snow-shot) | ![Stars](https://img.shields.io/github/stars/mg-chao/snow-shot?style=social) | 开源跨平台截图录屏工具，支持区域截取、本地OCR、图片批注及屏幕录制。 |
+| [oink](https://github.com/oinkvm/oink) | ![Stars](https://img.shields.io/github/stars/oinkvm/oink?style=social) | Oink构建Windows与Mac间的对等共享网络，让任一设备控制其他设备，支持剪贴板同步、音频共享及自动发现，流量默认加密。 |
+| [pikvm](https://github.com/pikvm/pikvm) | ![Stars](https://img.shields.io/github/stars/pikvm/pikvm?style=social) | PiKVM是基于树莓派的开源IP-KVM方案，实现服务器远程键鼠、视频、电源管理及虚拟光驱启动。 |

@@ -7,7 +7,7 @@ sidebar_label: android
 
 # android
 
-本分类共 **28** 个项目。
+本分类共 **30** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -41,3 +41,5 @@ sidebar_label: android
 | [lamda](https://github.com/rev1si0n/lamda) | ![Stars](https://img.shields.io/github/stars/rev1si0n/lamda?style=social) | FIRERPA 是全能 Android 设备控制平台，集成远程桌面、UI 自动化、网络抓包、Frida 逆向及 AI 代理等能力。 |
 | [hooker](https://github.com/CreditTone/hooker) | ![Stars](https://img.shields.io/github/stars/CreditTone/hooker?style=social) | hooker是基于Frida的安卓逆向工具，提供SSL绕过、webserver注入和自动化hook脚本生成等核心功能。 |
 | [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | ![Stars](https://img.shields.io/github/stars/Eynnzerr/TelemetryCleaner?style=social) | 检测并管理国行Android预置的运营商遥测组件，支持查看状态、权限管理及卸载恢复。 |
+| [phone-harness](https://github.com/phone-harness/phone-harness) | ![Stars](https://img.shields.io/github/stars/phone-harness/phone-harness?style=social) | 让AI代理操控真机，支持iOS和Android，实现点击、输入及屏幕阅读，无需越狱或安装。 |
+| [nectarlink](https://github.com/thtbee/nectarlink) | ![Stars](https://img.shields.io/github/stars/thtbee/nectarlink?style=social) | Android与PC无缝互联工具，实现通知、消息、文件同步及屏幕镜像，本地加密免云。 |
