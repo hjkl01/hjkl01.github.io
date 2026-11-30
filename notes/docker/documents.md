@@ -46,3 +46,39 @@ services:
   #   depends_on:
   #     - doc-editor
 ```
+
+
+## nginx.conf
+```yaml
+server {
+    listen 80;
+    server_name _;
+
+    # /editor  → editor.html（Vite 多入口构建产物）
+    location = /editor {
+        proxy_pass http://doc-editor:80/editor.html$is_args$args;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # /history → history.html
+    location = /history {
+        proxy_pass http://doc-editor:80/history.html$is_args$args;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # 其他所有请求直接转发给 static-web-server
+    location / {
+        proxy_pass http://doc-editor:80;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
