@@ -7,7 +7,7 @@ sidebar_label: windows
 
 # windows
 
-本分类共 **42** 个项目。
+本分类共 **44** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -55,3 +55,5 @@ sidebar_label: windows
 | [Mocreak](https://github.com/OdysseusYuan/Mocreak) | ![Stars](https://img.shields.io/github/stars/OdysseusYuan/Mocreak?style=social) | 一键下载、安装并部署正版Windows系统与多版本Office，支持高度定制、多语言及多场景办公增强。 |
 | [weblink](https://github.com/99percentpeople/weblink) | ![Stars](https://img.shields.io/github/stars/99percentpeople/weblink?style=social) | 基于 WebRTC 的点对点协作平台，支持聊天、文件传输、音视频通话及远程桌面控制与 AI 自动化。 |
 | [3z9wopt](https://github.com/3z9w/3z9wopt) | ![Stars](https://img.shields.io/github/stars/3z9w/3z9wopt?style=social) | Windows免安装清理优化工具箱，集垃圾清理、系统优化、启动项、驱动、蓝屏分析等十大模块于一体。 |
+| [Argus](https://github.com/Ray-lea/Argus) | ![Stars](https://img.shields.io/github/stars/Ray-lea/Argus?style=social) | Argus是开源Windows任务管理器，用Rust实现，提供进程管理、性能监控、历史回溯及文件占用查找功能。 |
+| [WinRust](https://github.com/Lemxy/WinRust) | ![Stars](https://img.shields.io/github/stars/Lemxy/WinRust?style=social) | WinRust用Rust重写Windows任务栏、资源管理器等核心组件，提供更快、更轻量的原生系统界面，可替换默认Shell。 |

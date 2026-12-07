@@ -7,7 +7,7 @@ sidebar_label: GitHub 项目
 
 # GitHub 项目集
 
-共收录 **2554** 个项目，分为 **56** 个分类。Star 数通过 Shields.io 动态加载。
+共收录 **2556** 个项目，分为 **56** 个分类。Star 数通过 Shields.io 动态加载。
 
 | 分类 | 项目数量 |
 | --- | ---: |
@@ -66,4 +66,4 @@ sidebar_label: GitHub 项目
 | [translation](/notes/github/translation) | 3 |
 | [tv](/notes/github/tv) | 13 |
 | [web](/notes/github/web) | 29 |
-| [windows](/notes/github/windows) | 42 |
+| [windows](/notes/github/windows) | 44 |
