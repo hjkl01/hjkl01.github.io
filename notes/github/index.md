@@ -7,15 +7,15 @@ sidebar_label: GitHub 项目
 
 # GitHub 项目集
 
-共收录 **2552** 个项目，分为 **56** 个分类。Star 数通过 Shields.io 动态加载。
+共收录 **2554** 个项目，分为 **56** 个分类。Star 数通过 Shields.io 动态加载。
 
 | 分类 | 项目数量 |
 | --- | ---: |
 | [AI](/notes/github/AI) | 481 |
 | [ai_api](/notes/github/ai_api) | 16 |
-| [ai_app](/notes/github/ai_app) | 55 |
+| [ai_app](/notes/github/ai_app) | 56 |
 | [ai_mcp](/notes/github/ai_mcp) | 22 |
-| [ai_media](/notes/github/ai_media) | 36 |
+| [ai_media](/notes/github/ai_media) | 37 |
 | [ai_rag](/notes/github/ai_rag) | 11 |
 | [ai_skills](/notes/github/ai_skills) | 46 |
 | [android](/notes/github/android) | 30 |

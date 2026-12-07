@@ -7,7 +7,7 @@ sidebar_label: ai_media
 
 # ai_media
 
-本分类共 **36** 个项目。
+本分类共 **37** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -49,3 +49,4 @@ sidebar_label: ai_media
 | [ace-step-ui](https://github.com/fspecii/ace-step-ui) | ![Stars](https://img.shields.io/github/stars/fspecii/ace-step-ui?style=social) | 开源本地 AI 音乐生成工具，免费替代 Suno，支持生成带人声的完整歌曲和多种音乐风格 |
 | [pocket-tts](https://github.com/kyutai-labs/pocket-tts) | ![Stars](https://img.shields.io/github/stars/kyutai-labs/pocket-tts?style=social) | 轻量 CPU 文本转语音工具，支持低延迟流式输出、语音克隆与多语言。 |
 | [mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | ![Stars](https://img.shields.io/github/stars/CzzzzzzJ/mdldm-maitian?style=social) | 麦田是AI驱动的自媒体工作台，自动分发内容至多平台，并采集数据、分析转化，简化多平台运营。 |
+| [rea-video](https://github.com/JuneYaooo/rea-video) | ![Stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=social) | 逐帧分析视频，判定拍摄、AI或代码生成，并提供复刻方案。 |
