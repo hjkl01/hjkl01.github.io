@@ -7,7 +7,7 @@ sidebar_label: games
 
 # games
 
-本分类共 **47** 个项目。
+本分类共 **49** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -60,3 +60,5 @@ sidebar_label: games
 | [veloren](https://github.com/veloren/veloren) | ![Stars](https://img.shields.io/github/stars/veloren/veloren?style=social) | Veloren是一款开放世界奇幻动作冒险RPG游戏 |
 | [RetroArch](https://github.com/libretro/RetroArch) | ![Stars](https://img.shields.io/github/stars/libretro/RetroArch?style=social) | 多平台统一前端，加载各类模拟器核心，支持游戏回放、实时回溯等。 |
 | [Hookshot](https://github.com/NotRexed/Hookshot) | ![Stars](https://img.shields.io/github/stars/NotRexed/Hookshot?style=social) | Hookshot是塞尔达传说时之笛PC原生运行器，将游戏代码静态重编译为Windows或Linux可执行程序，支持图形渲染与自定义模组。 |
+| [larp](https://github.com/larpcity/larp) | ![Stars](https://img.shields.io/github/stars/larpcity/larp?style=social) | 兼容层，让Xbox Series游戏在Windows本地原生运行 |
+| [Eglantine](https://github.com/Eglantine-Community/Eglantine) | ![Stars](https://img.shields.io/github/stars/Eglantine-Community/Eglantine?style=social) | 开源Switch2模拟器，基于C++开发，支持多平台，可高速运行部分游戏。 |

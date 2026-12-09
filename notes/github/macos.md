@@ -7,7 +7,7 @@ sidebar_label: macos
 
 # macos
 
-本分类共 **25** 个项目。
+本分类共 **26** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -38,3 +38,4 @@ sidebar_label: macos
 | [whatcable](https://github.com/darrylmorley/whatcable) | ![Stars](https://img.shields.io/github/stars/darrylmorley/whatcable?style=social) | Mac菜单栏工具，识别USB-C线缆规格并诊断充电慢的原因。 |
 | [zerobrew](https://github.com/lucasgelfond/zerobrew) | ![Stars](https://img.shields.io/github/stars/lucasgelfond/zerobrew?style=social) | zerobrew 是为 Homebrew 打造的性能优化工具，利用内容寻址存储和 APFS 克隆技术，使包安装速度提升数倍。 |
 | [sill](https://github.com/Saffsanity/sill) | ![Stars](https://img.shields.io/github/stars/Saffsanity/sill?style=social) | 将Mac窗口或桌面以HEVC视频串流至iPhone或iPad，支持触控、键盘等输入，本地直连无服务器。 |
+| [reims-go](https://github.com/Nwflower/reims-go) | ![Stars](https://img.shields.io/github/stars/Nwflower/reims-go?style=social) | 在Windows上运行macOS虚拟机，支持GPU加速、文件共享和即时克隆。 |

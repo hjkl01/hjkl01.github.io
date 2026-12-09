@@ -7,7 +7,7 @@ sidebar_label: input
 
 # input
 
-本分类共 **8** 个项目。
+本分类共 **9** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -21,3 +21,4 @@ sidebar_label: input
 | [kanata](https://github.com/jtroo/kanata) | ![Stars](https://img.shields.io/github/stars/jtroo/kanata?style=social) | 跨平台键盘重映射工具，支持多层按键与高级自定义，提升打字舒适度。 |
 | [imewlconverter](https://github.com/studyzy/imewlconverter) | ![Stars](https://img.shields.io/github/stars/studyzy/imewlconverter?style=social) | 支持五十余种输入法词库格式互转，支持批量及命令行模式，适配多平台 |
 | [qingjian](https://github.com/qingjian-team/qingjian) | ![Stars](https://img.shields.io/github/stars/qingjian-team/qingjian?style=social) | 一款支持多语言译词显示的输入法，边打字边学外语，支持简拼纠错。 |
+| [rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data) | ![Stars](https://img.shields.io/github/stars/amzxyz/rime-wanxiang-data?style=social) | 基于48G语料构建RIME中文语法模型与精准词库，提供高命中输入模型，显著提升拼音输入准确率。 |

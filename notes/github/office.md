@@ -7,7 +7,7 @@ sidebar_label: office
 
 # office
 
-本分类共 **20** 个项目。
+本分类共 **21** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -33,3 +33,4 @@ sidebar_label: office
 | [gotenberg](https://github.com/gotenberg/gotenberg) | ![Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social) | Docker 文档转 PDF API，支持 HTML、Markdown、Office 格式转换 |
 | [pdf2htmlEX](https://github.com/pdf2htmlEX/pdf2htmlEX) | ![Stars](https://img.shields.io/github/stars/pdf2htmlEX/pdf2htmlEX?style=social) | 将PDF转换为HTML，保留精确排版、字体、链接、书签和多媒体，适用于学术论文与复杂布局文档。 |
 | [bento](https://github.com/nyblnet/bento) | ![Stars](https://img.shields.io/github/stars/nyblnet/bento?style=social) | 单文件演示工具，内嵌编辑与放映功能，支持离线协作、图表及AI修改，解决文档锁定问题。 |
+| [weavon](https://github.com/weavon/weavon) | ![Stars](https://img.shields.io/github/stars/weavon/weavon?style=social) | Weavon是用Rust编写的单二进制文档转换器，兼容Pandoc 3.14，支持无TeX内置PDF引擎及多格式互转，速度更快且体积更小。 |
