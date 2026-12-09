@@ -7,7 +7,7 @@ sidebar_label: ai_app
 
 # ai_app
 
-本分类共 **56** 个项目。
+本分类共 **57** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -69,3 +69,4 @@ sidebar_label: ai_app
 | [mem0](https://github.com/mem0ai/mem0) | ![Stars](https://img.shields.io/github/stars/mem0ai/mem0?style=social) | Mem0是AI记忆层，让AI助手记住用户偏好与历史信息，实现个性化交互。 |
 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ![Stars](https://img.shields.io/github/stars/ccch1mneyyy/dsh-Go?style=social) | 手机端 DeepSeek Harness 客户端，支持本机运行、远程连接、手机操控及对话分享。 |
 | [qm](https://github.com/yc-software/qm) | ![Stars](https://img.shields.io/github/stars/yc-software/qm?style=social) | 团队级AI代理框架，在Slack与Web提供隔离工作区、持久内存与自动化任务，支持自选模型及自有云部署。 |
+| [paseo](https://github.com/getpaseo/paseo) | ![Stars](https://img.shields.io/github/stars/getpaseo/paseo?style=social) | 统一多智能体开发环境，支持并行代理、多端协作及内置编排工作流。 |

@@ -7,7 +7,7 @@ sidebar_label: nginx
 
 # nginx
 
-本分类共 **15** 个项目。
+本分类共 **16** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -28,3 +28,4 @@ sidebar_label: nginx
 | [nginxWebUI](https://github.com/cym1102/nginxWebUI) | ![Stars](https://img.shields.io/github/stars/cym1102/nginxWebUI?style=social) | nginxWebUI 是一款图形化管理 nginx 配置的工具，支持反向代理、负载均衡、SSL 证书自动申请续签，可一键生成配置文件并控制 nginx 启动重载。 |
 | [nginxpulse](https://github.com/likaia/nginxpulse) | ![Stars](https://img.shields.io/github/stars/likaia/nginxpulse?style=social) | NginxPulse 是 Nginx 日志分析与可视化面板，支持实时统计、PV 过滤、IP 归属地查询与客户端解析。 |
 | [reading-code-of-nginx-1.9.2](https://github.com/y123456yz/reading-code-of-nginx-1.9.2) | ![Stars](https://img.shields.io/github/stars/y123456yz/reading-code-of-nginx-1.9.2?style=social) | 对 nginx-1.9.2 源码进行详细中文注释分析，并将高并发设计思想应用于其他代理中间件。 |
+| [envoy](https://github.com/envoyproxy/envoy) | ![Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social) | 云原生高性能代理，解决边缘、中间及服务间流量管理问题。 |

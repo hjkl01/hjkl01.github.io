@@ -7,7 +7,7 @@ sidebar_label: docker
 
 # docker
 
-本分类共 **64** 个项目。
+本分类共 **63** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -59,7 +59,6 @@ sidebar_label: docker
 | [kubernetes](https://github.com/kubernetes/kubernetes) | ![Stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social) | Kubernetes 是开源容器编排系统，用于管理容器化应用的自动部署、运维与扩展。 |
 | [kyverno](https://github.com/kyverno/kyverno) | ![Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social) | Kyverno 是 Kubernetes 策略引擎，通过策略即代码实现资源验证、修改与生成，保障安全合规与自动化治理。 |
 | [lazydocker](https://github.com/jesseduffield/lazydocker) | ![Stars](https://img.shields.io/github/stars/jesseduffield/lazydocker?style=social) | LazyDocker 是一款终端 UI 工具，方便地管理和监控 Docker 容器及 Compose 服务。 |
-| [learn-to-apply](https://github.com/767829413/learn-to-apply) | ![Stars](https://img.shields.io/github/stars/767829413/learn-to-apply?style=social) | 个人技术笔记仓库，覆盖Golang、Rust、Linux、K8s、数据库及AI Agent等领域知识。 |
 | [lima](https://github.com/lima-vm/lima) | ![Stars](https://img.shields.io/github/stars/lima-vm/lima?style=social) | 启动Linux虚拟机，自动共享文件和端口转发，支持containerd、Docker、Kubernetes等容器运行环境。 |
 | [minio](https://github.com/minio/minio) | ![Stars](https://img.shields.io/github/stars/minio/minio?style=social) | 高性能 S3 兼容对象存储，专为 AI/ML 与数据分析设计。 |
 | [moby](https://github.com/moby/moby) | ![Stars](https://img.shields.io/github/stars/moby/moby?style=social) | Moby是开源容器化框架，提供模块化组件集合，用于构建自定义容器系统。 |

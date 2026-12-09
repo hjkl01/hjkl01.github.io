@@ -7,18 +7,18 @@ sidebar_label: GitHub 项目
 
 # GitHub 项目集
 
-共收录 **2565** 个项目，分为 **56** 个分类。Star 数通过 Shields.io 动态加载。
+共收录 **2567** 个项目，分为 **56** 个分类。Star 数通过 Shields.io 动态加载。
 
 | 分类 | 项目数量 |
 | --- | ---: |
-| [AI](/notes/github/AI) | 481 |
+| [AI](/notes/github/AI) | 480 |
 | [ai_api](/notes/github/ai_api) | 16 |
-| [ai_app](/notes/github/ai_app) | 56 |
+| [ai_app](/notes/github/ai_app) | 57 |
 | [ai_mcp](/notes/github/ai_mcp) | 22 |
 | [ai_media](/notes/github/ai_media) | 39 |
-| [ai_rag](/notes/github/ai_rag) | 11 |
+| [ai_rag](/notes/github/ai_rag) | 12 |
 | [ai_skills](/notes/github/ai_skills) | 46 |
-| [android](/notes/github/android) | 30 |
+| [android](/notes/github/android) | 31 |
 | [api](/notes/github/api) | 14 |
 | [backup](/notes/github/backup) | 12 |
 | [chat](/notes/github/chat) | 50 |
@@ -30,7 +30,7 @@ sidebar_label: GitHub 项目
 | [database](/notes/github/database) | 133 |
 | [deploy](/notes/github/deploy) | 58 |
 | [desktop](/notes/github/desktop) | 23 |
-| [docker](/notes/github/docker) | 64 |
+| [docker](/notes/github/docker) | 63 |
 | [docs](/notes/github/docs) | 6 |
 | [download](/notes/github/download) | 38 |
 | [email](/notes/github/email) | 23 |
@@ -52,7 +52,7 @@ sidebar_label: GitHub 项目
 | [music](/notes/github/music) | 10 |
 | [neovim](/notes/github/neovim) | 110 |
 | [network](/notes/github/network) | 36 |
-| [nginx](/notes/github/nginx) | 15 |
+| [nginx](/notes/github/nginx) | 16 |
 | [nodejs](/notes/github/nodejs) | 40 |
 | [ocr](/notes/github/ocr) | 12 |
 | [office](/notes/github/office) | 21 |

@@ -7,7 +7,7 @@ sidebar_label: AI
 
 # AI
 
-本分类共 **481** 个项目。
+本分类共 **480** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -402,7 +402,6 @@ sidebar_label: AI
 | [buzz](https://github.com/block/buzz) | ![Stars](https://img.shields.io/github/stars/block/buzz?style=social) | 基于 Nostr 的人机协同工作空间，统一整合沟通、代码审查与自动化工作流。 |
 | [claurst](https://github.com/Kuberwastaken/claurst) | ![Stars](https://img.shields.io/github/stars/Kuberwastaken/claurst?style=social) | 开源多AI提供商终端编码代理，基于Rust构建的高效编程助手。 |
 | [cli-printing-press](https://github.com/mvanhorn/cli-printing-press) | ![Stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social) | 自动为任意API或网站生成面向AI Agent的Go CLI和MCP服务器，内置本地SQLite存储与复合查询能力。 |
-| [cocoindex](https://github.com/cocoindex-io/cocoindex) | ![Stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex?style=social) | 增量数据同步引擎，持续为AI代理提供新鲜上下文，仅重处理变更内容。 |
 | [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | ![Stars](https://img.shields.io/github/stars/openai/codex-plugin-cc?style=social) | 在 Claude Code 内调用 Codex，支持代码审查、任务委托与后台作业管理。 |
 | [continue](https://github.com/continuedev/continue) | ![Stars](https://img.shields.io/github/stars/continuedev/continue?style=social) | 开源AI编码智能体，支持CLI、VS Code和JetBrains，为开发者提供AI辅助编程能力。 |
 | [craft-agents-oss](https://github.com/craft-ai-agents/craft-agents-oss) | ![Stars](https://img.shields.io/github/stars/craft-ai-agents/craft-agents-oss?style=social) | AI Agent 桌面应用，支持多会话管理与 MCP/REST API 集成。 |

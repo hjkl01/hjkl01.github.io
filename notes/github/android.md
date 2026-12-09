@@ -7,7 +7,7 @@ sidebar_label: android
 
 # android
 
-本分类共 **30** 个项目。
+本分类共 **31** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -43,3 +43,4 @@ sidebar_label: android
 | [TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | ![Stars](https://img.shields.io/github/stars/Eynnzerr/TelemetryCleaner?style=social) | 检测并管理国行Android预置的运营商遥测组件，支持查看状态、权限管理及卸载恢复。 |
 | [phone-harness](https://github.com/phone-harness/phone-harness) | ![Stars](https://img.shields.io/github/stars/phone-harness/phone-harness?style=social) | 让AI代理操控真机，支持iOS和Android，实现点击、输入及屏幕阅读，无需越狱或安装。 |
 | [nectarlink](https://github.com/thtbee/nectarlink) | ![Stars](https://img.shields.io/github/stars/thtbee/nectarlink?style=social) | Android与PC无缝互联工具，实现通知、消息、文件同步及屏幕镜像，本地加密免云。 |
+| [pinky](https://github.com/DIYgod/pinky) | ![Stars](https://img.shields.io/github/stars/DIYgod/pinky?style=social) | 让AI智能体在人类监督下操作手机，支持审批、接管和记录，实现安全可控的自动化。 |
