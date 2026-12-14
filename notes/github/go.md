@@ -7,12 +7,13 @@ sidebar_label: go
 
 # go
 
-本分类共 **44** 个项目。
+本分类共 **45** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [mygo](https://github.com/egoist/mygo) | ![Stars](https://img.shields.io/github/stars/egoist/mygo?style=social) | MyGo是纯Go跨平台框架，支持原生或Web界面，编译为单二进制，兼容桌面与移动设备。 |
 | [overlord](https://github.com/bilibili/overlord) | ![Stars](https://img.shields.io/github/stars/bilibili/overlord?style=social) | Go语言编写的memcache与Redis代理及集群管理平台，提供自动化高可用缓存服务方案。 |
 | [go-github](https://github.com/google/go-github) | ![Stars](https://img.shields.io/github/stars/google/go-github?style=social) | Go语言编写的GitHub API v3客户端库，提供REST API访问、认证、分页及Webhook事件处理能力。 |
 | [grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | ![Stars](https://img.shields.io/github/stars/grpc-ecosystem/grpc-gateway?style=social) | gRPC-Gateway 将 gRPC 服务转换为 RESTful HTTP JSON API，支持同时提供 gRPC 和 HTTP 接口。 |

@@ -7,12 +7,13 @@ sidebar_label: macos
 
 # macos
 
-本分类共 **26** 个项目。
+本分类共 **27** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [reims-vgpu](https://github.com/steelbrain/reims-vgpu) | ![Stars](https://img.shields.io/github/stars/steelbrain/reims-vgpu?style=social) | reims-vgpu是macOS虚拟机虚拟GPU，基于Vulkan提供硬件加速图形，支持多架构宿主与macOS客制化驱动。 |
 | [LocationSimulator](https://github.com/Schlaubischlump/LocationSimulator) | ![Stars](https://img.shields.io/github/stars/Schlaubischlump/LocationSimulator?style=social) | 一款macOS应用，无需越狱即可为iOS设备模拟地理位置，支持固定位置设定和移动轨迹模拟。 |
 | [icloud_photos_downloader](https://github.com/icloud-photos-downloader/icloud_photos_downloader) | ![Stars](https://img.shields.io/github/stars/icloud-photos-downloader/icloud_photos_downloader?style=social) | 命令行工具，用于下载和管理iCloud照片库，支持多种同步模式与格式。 |
 | [Impactor](https://github.com/claration/Impactor) | ![Stars](https://img.shields.io/github/stars/claration/Impactor?style=social) | 开源跨平台iOS侧载工具，使用Apple ID签名并安装应用。 |

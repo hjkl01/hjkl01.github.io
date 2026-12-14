@@ -7,13 +7,14 @@ sidebar_label: AI
 
 # AI
 
-本分类共 **480** 个项目。
+本分类共 **489** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
 | [claude-seo](https://github.com/AgriciDaniel/claude-seo) | ![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=social) | SEO审计插件，覆盖技术与AI搜索，生成优化方案。 |
+| [magnitude](https://github.com/magnitudedev/magnitude) | ![Stars](https://img.shields.io/github/stars/magnitudedev/magnitude?style=social) | Magnitude是开源推理引擎，利用GPU、内存和SSD在普通电脑上运行大模型，支持多硬件，免成本且隐私。 |
 | [microduck](https://github.com/pollen-robotics/microduck) | ![Stars](https://img.shields.io/github/stars/pollen-robotics/microduck?style=social) | 基于强化学习的小型双足机器人控制系统，可实现行走、滚动、抓取等功能。 |
 | [x-algorithm](https://github.com/xai-org/x-algorithm) | ![Stars](https://img.shields.io/github/stars/xai-org/x-algorithm?style=social) | X“为你推荐”信息流算法代码库，通过多源检索、Transformer排序及可见性过滤，决定用户可见及排序的帖子。 |
 | [xerj](https://github.com/xerj-org/xerj) | ![Stars](https://img.shields.io/github/stars/xerj-org/xerj?style=social) | XERJ是一个本地AI搜索引擎，可自动索引任意文件夹，帮助编码智能体精准检索代码并大幅减少Token消耗。 |
@@ -23,6 +24,7 @@ sidebar_label: AI
 | [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | ![Stars](https://img.shields.io/github/stars/guillaumemeyer/watermarks-remover?style=social) | 工具用于从文本和文件中移除多家AI厂商的溯源水印与元数据。 |
 | [ag-ui](https://github.com/ag-ui-protocol/ag-ui) | ![Stars](https://img.shields.io/github/stars/ag-ui-protocol/ag-ui?style=social) | AG-UI是开放协议，通过双向事件流连接任意AI智能体与前端应用，实现跨框架标准化通信。 |
 | [AIClient-2-API](https://github.com/justlovemaki/AIClient-2-API) | ![Stars](https://img.shields.io/github/stars/justlovemaki/AIClient-2-API?style=social) | 将客户端专属大模型API转换为OpenAI兼容接口，支持多协议智能转换与账户池管理。 |
+| [gpui](https://github.com/zed-industries/gpui) | ![Stars](https://img.shields.io/github/stars/zed-industries/gpui?style=social) | Rust语言GPU加速用户界面框架，支持多平台高性能图形渲染 |
 | [herdr](https://github.com/herdrdev/herdr) | ![Stars](https://img.shields.io/github/stars/herdrdev/herdr?style=social) | 多机编码代理终端管理器，断连保活、恢复布局、多机统一窗口与代理会话监控。 |
 | [open-ontologies](https://github.com/fabio-rovai/open-ontologies) | ![Stars](https://img.shields.io/github/stars/fabio-rovai/open-ontologies?style=social) | 本工具规划本体变更，生成可独立验证的推导证明，支持多种推理与校验。 |
 | [plannotator](https://github.com/backnotprop/plannotator) | ![Stars](https://img.shields.io/github/stars/backnotprop/plannotator?style=social) | 本地浏览器工具，审查AI代理生成的代码与计划，支持标注并即时反馈。 |
@@ -38,33 +40,40 @@ sidebar_label: AI
 | [AntigravityManager](https://github.com/Draculabo/AntigravityManager) | ![Stars](https://img.shields.io/github/stars/Draculabo/AntigravityManager?style=social) | Antigravity Manager 是一款专业多账号管理工具，用于批量管理 Google Gemini 和 Claude AI 账号，支持智能自动切换、实时配额监控及本地 API 代理服务。 |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | ![Stars](https://img.shields.io/github/stars/AstrBotDevs/AstrBot?style=social) | 开源一站式AI聊天机器人平台，集成多平台IM，支持大模型对话、Agent、插件扩展和知识库。 |
 | [Awesome-ML-SYS-Tutorial](https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial) | ![Stars](https://img.shields.io/github/stars/zhaochenyang20/Awesome-ML-SYS-Tutorial?style=social) | 机器学习系统学习笔记，聚焦RL基础设施与推理系统，构建正确基础以确保算法结论可靠。 |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) | ![Stars](https://img.shields.io/github/stars/BitterSecurity/Decepticon?style=social) | 自动红队代理，执行侦察到C2的完整攻击链，实现自主渗透测试与红队演练。 |
 | [BettaFish](https://github.com/666ghj/BettaFish) | ![Stars](https://img.shields.io/github/stars/666ghj/BettaFish?style=social) | 多智能体舆情分析系统，自动监控30+社媒并生成深度分析报告。 |
 | [claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | ![Stars](https://img.shields.io/github/stars/anthropics/claude-quickstarts?style=social) | 提供Claude API应用开发快速入门项目，涵盖客服、数据分析及智能代理等场景 |
 | [Bonsai-demo](https://github.com/PrismML-Eng/Bonsai-demo) | ![Stars](https://img.shields.io/github/stars/PrismML-Eng/Bonsai-demo?style=social) | 本地运行 Bonsai 2 27B 推理模型，支持多平台视觉、工具调用与长上下文。 |
+| [agent-framework](https://github.com/microsoft/agent-framework) | ![Stars](https://img.shields.io/github/stars/microsoft/agent-framework?style=social) | 微软多语言框架，用于构建生产级智能体及多智能体工作流。 |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | ![Stars](https://img.shields.io/github/stars/elementalsouls/Claude-BugHunter?style=social) | 面向AI代理的外部漏洞挖掘与红队技能集，覆盖Web应用漏洞及企业平台攻击链，支持多框架自动加载。 |
 | [CopilotKit](https://github.com/CopilotKit/CopilotKit) | ![Stars](https://img.shields.io/github/stars/CopilotKit/CopilotKit?style=social) | 多框架多渠道 AI 代理应用 SDK，支持生成式 UI、共享状态与人在回路交互。 |
 | [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | ![Stars](https://img.shields.io/github/stars/tradermonty/claude-trading-skills?style=social) | 为限时个人投资者提供市场审查、风险管理、交易规划及复盘的结构化AI工作流工具，不代替买卖决策。 |
 | [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) | ![Stars](https://img.shields.io/github/stars/FunAudioLLM/CosyVoice?style=social) | 基于大语言模型的多语言零样本文本转语音合成系统 |
 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | ![Stars](https://img.shields.io/github/stars/hacksider/Deep-Live-Cam?style=social) | Deep-Live-Cam是一款实时换脸工具,可通过单张图片实现摄像头/视频的AI深度伪造换脸功能。 |
 | [llm-d-router](https://github.com/llm-d/llm-d-router) | ![Stars](https://img.shields.io/github/stars/llm-d/llm-d-router?style=social) | llm-d Router 是 LLM 推理流量的智能调度器，通过负载和缓存感知路由、请求优先级和流量控制，优化大模型推理性能。 |
+| [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | ![Stars](https://img.shields.io/github/stars/elder-plinius/OBLITERATUS?style=social) | OBLITERATUS是LLM安全机制分析工具，可定位并移除模型拒答方向，支持权重编辑、激活引导及可逆干预，用于对齐研究与机制可解释性。 |
 | [DeepCode](https://github.com/HKUDS/DeepCode) | ![Stars](https://img.shields.io/github/stars/HKUDS/DeepCode?style=social) | DeepCode是开源多智能体编码助手，能理解项目、生成代码、运行测试并验证结果。 |
 | [DeepSeek-TUI](https://github.com/Hmbown/DeepSeek-TUI) | ![Stars](https://img.shields.io/github/stars/Hmbown/DeepSeek-TUI?style=social) | 开源编码代理，可在终端读取项目、编辑文件、运行命令，支持任意 AI 模型。 |
 | [SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) | ![Stars](https://img.shields.io/github/stars/twostraws/SwiftUI-Agent-Skill?style=social) | AI编程助手技能，指导生成更智能简洁的SwiftUI代码，规避常见错误与性能问题。 |
 | [DeepTutor](https://github.com/HKUDS/DeepTutor) | ![Stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=social) | AI个性化导师系统，提供智能辅导、知识检索与学习跟踪功能。 |
 | [vllm](https://github.com/vllm-project/vllm) | ![Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social) | 大语言模型高速推理和服务框架，支持 200+ 模型架构。 |
+| [autoresearch](https://github.com/karpathy/autoresearch) | ![Stars](https://img.shields.io/github/stars/karpathy/autoresearch?style=social) | 让AI代理自主修改代码并训练小模型，通过固定时间预算迭代实验，以优化验证损失。 |
 | [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | ![Stars](https://img.shields.io/github/stars/modelscope/DiffSynth-Studio?style=social) | 开源扩散模型引擎，支持图像、视频、音频生成的推理与训练，提供显存管理和参数量化能力。 |
 | [ECC](https://github.com/affaan-m/ECC) | ![Stars](https://img.shields.io/github/stars/affaan-m/ECC?style=social) | ECC是AI编程助手的工程系统，提供规划、测试、审查、记忆等能力，将重复经验转化为可复用技能与流程。 |
 | [AIStudio2API](https://github.com/Mag1cFall/AIStudio2API) | ![Stars](https://img.shields.io/github/stars/Mag1cFall/AIStudio2API?style=social) | 将Google AI Studio协议转换为OpenAI、Anthropic和Gemini兼容API的代理服务 |
 | [Everywhere](https://github.com/DearVa/Everywhere) | ![Stars](https://img.shields.io/github/stars/DearVa/Everywhere?style=social) | Everywhere 是跨平台 AI 助手，智能感知屏幕上下文，支持多模型一键调用 |
 | [FalkorDB](https://github.com/FalkorDB/FalkorDB) | ![Stars](https://img.shields.io/github/stars/FalkorDB/FalkorDB?style=social) | FalkorDB 是首款基于稀疏矩阵和线性代数的超低延迟图数据库，专为 LLM 和知识图谱设计，支持 OpenCypher。 |
 | [sglang](https://github.com/sgl-project/sglang) | ![Stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social) | SGLang 是面向大语言模型和多模态模型的高速推理框架，支持智能体、大规模部署与强化学习。 |
+| [Strata](https://github.com/Niko1221/Strata) | ![Stars](https://img.shields.io/github/stars/Niko1221/Strata?style=social) | 开源工具，支持本地运行AI模型，实现聊天、编码及图像处理，无需账号。 |
 | [tokenspeed](https://github.com/lightseekorg/tokenspeed) | ![Stars](https://img.shields.io/github/stars/lightseekorg/tokenspeed?style=social) | TokenSpeed 是面向 agentic 工作负载的 LLM 推理引擎，兼具 TensorRT-LLM 的高性能与 vLLM 的易用性。 |
 | [Foundations-of-LLMs](https://github.com/ZJU-LLMs/Foundations-of-LLMs) | ![Stars](https://img.shields.io/github/stars/ZJU-LLMs/Foundations-of-LLMs?style=social) | 浙大开源的大模型基础教材，系统讲解LLM架构、微调、Prompt工程等知识体系。 |
+| [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | ![Stars](https://img.shields.io/github/stars/PurpleDoubleD/locally-uncensored?style=social) | 本地AI桌面应用，集成聊天、编程、图像、视频及智能体功能，无需配置。 |
 | [FunASR](https://github.com/modelscope/FunASR) | ![Stars](https://img.shields.io/github/stars/modelscope/FunASR?style=social) | FunASR 是工业级语音识别工具包，支持离线、流式及边缘部署，提供 ASR、VAD、标点等核心能力。 |
 | [harvey](https://github.com/ethanplusai/harvey) | ![Stars](https://img.shields.io/github/stars/ethanplusai/harvey?style=social) | Harvey是一款运行在本地订阅计划上的自主销售Agent，自动寻找潜在客户、写个性化开发邮件、处理回复，全程人工审核后才发送。 |
 | [phone-harness](https://github.com/ShawnPana/phone-harness) | ![Stars](https://img.shields.io/github/stars/ShawnPana/phone-harness?style=social) | 连接 AI agent 到真实手机，自动识别屏幕内容并执行点击、输入等操作，支持 iOS 和 Android。 |
 | [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | ![Stars](https://img.shields.io/github/stars/RVC-Boss/GPT-SoVITS?style=social) | 这是一个支持零样本和少样本语音克隆的文本转语音项目，可实现高质量多语言语音合成。 |
 | [GenieX](https://github.com/qualcomm/GenieX) | ![Stars](https://img.shields.io/github/stars/qualcomm/GenieX?style=social) | GenieX 是高通设备本地 AI 推理运行时，支持在骁龙芯片上高效运行 LLM/VLM 模型。 |
+| [d2](https://github.com/d2lang/d2) | ![Stars](https://img.shields.io/github/stars/d2lang/d2?style=social) | 一款现代图表脚本语言，将文本转换为图形，支持多种样式和实时预览。 |
 | [Hacx-GPT](https://github.com/BlackTechX011/Hacx-GPT) | ![Stars](https://img.shields.io/github/stars/BlackTechX011/Hacx-GPT?style=social) | 开源 CLI 工具，接入多 AI 提供商，通过越狱提示减少审查限制，实现无限制的对话与代码生成能力。 |
 | [Handy](https://github.com/cjpais/Handy) | ![Stars](https://img.shields.io/github/stars/cjpais/Handy?style=social) | Handy 是离线语音转文字工具，本地处理保护隐私，快捷键实现语音快速录入。 |
 | [Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) | ![Stars](https://img.shields.io/github/stars/MoonshotAI/Kimi-K2?style=social) | Kimi K2 是一款开源智能体大模型，专精于工具调用、复杂推理与自主问题解决。 |

@@ -7,12 +7,13 @@ sidebar_label: music
 
 # music
 
-本分类共 **10** 个项目。
+本分类共 **11** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [ytm-rs](https://github.com/grapedjuice/ytm-rs) | ![Stars](https://img.shields.io/github/stars/grapedjuice/ytm-rs?style=social) | Rust原生YouTube音乐桌面客户端，低内存，支持下载、歌词及多端同步。 |
 | [SpotiFLAC](https://github.com/afkarxyz/SpotiFLAC) | ![Stars](https://img.shields.io/github/stars/afkarxyz/SpotiFLAC?style=social) | 从Tidal、Qobuz等平台获取Spotify音轨的无损FLAC音频，无需账户。 |
 | [feishin](https://github.com/jeffvli/feishin) | ![Stars](https://img.shields.io/github/stars/jeffvli/feishin?style=social) | Feishin 是现代音乐播放器，支持 MPV/Web 后端、播放记录同步、智能歌单与歌词。 |
 | [librespot](https://github.com/librespot-org/librespot) | ![Stars](https://img.shields.io/github/stars/librespot-org/librespot?style=social) | 开源 Spotify 客户端库，支持音乐播放控制及作为 Spotify Connect 接收器。 |

@@ -7,12 +7,13 @@ sidebar_label: monitoring
 
 # monitoring
 
-本分类共 **45** 个项目。
+本分类共 **46** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [grafana](https://github.com/grafana/grafana) | ![Stars](https://img.shields.io/github/stars/grafana/grafana?style=social) | 开源监控与可观测平台，支持指标和日志的查询、可视化、告警及混合数据源探索。 |
 | [mimir](https://github.com/grafana/mimir) | ![Stars](https://img.shields.io/github/stars/grafana/mimir?style=social) | Grafana Mimir是Prometheus的可扩展长期存储解决方案，支持海量时序数据、全球指标视图、高可用与多租户架构。 |
 | [Pulse](https://github.com/rcourtman/Pulse) | ![Stars](https://img.shields.io/github/stars/rcourtman/Pulse?style=social) | Pulse 是一款自托管的运维监控平台，支持 Proxmox、Docker、Kubernetes 等多平台，提供实时状态监控、告警与 AI 巡检能力。 |
 | [ServerStatus](https://github.com/cppla/ServerStatus) | ![Stars](https://img.shields.io/github/stars/cppla/ServerStatus?style=social) | 轻量服务器监控面板，支持多节点在线状态、资源占用、网络延迟与服务告警。 |

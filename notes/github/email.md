@@ -7,12 +7,13 @@ sidebar_label: email
 
 # email
 
-本分类共 **23** 个项目。
+本分类共 **24** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [mail](https://github.com/flectar/mail) | ![Stars](https://img.shields.io/github/stars/flectar/mail?style=social) | 基于 Rust 的轻量原生邮件客户端，集成日历与联系人，以极速启动和极低内存占用为核心优势。 |
 | [BillionMail](https://github.com/Billionmail/BillionMail) | ![Stars](https://img.shields.io/github/stars/Billionmail/BillionMail?style=social) | 开源邮件服务器与营销平台，支持批量发送、统计分析及自建托管。 |
 | [sellbird](https://github.com/ethanplusai/sellbird) | ![Stars](https://img.shields.io/github/stars/ethanplusai/sellbird?style=social) | 基于现有AI订阅，自动查找客户、验证邮箱、撰写并发送个性化冷邮件，管理回复的开源外联平台。 |
 | [BillionMail](https://github.com/aaPanel/BillionMail) | ![Stars](https://img.shields.io/github/stars/aaPanel/BillionMail?style=social) | BillionMail是开源邮件服务器与邮件营销平台，支持邮件群发、数据分析与模板自定义，无需限制即可自托管管理邮件活动。 |

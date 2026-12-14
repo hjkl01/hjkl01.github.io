@@ -7,7 +7,7 @@ sidebar_label: github
 
 # github
 
-本分类共 **287** 个项目。
+本分类共 **289** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -31,6 +31,8 @@ sidebar_label: github
 | [ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | ![Stars](https://img.shields.io/github/stars/Autumn-27/ScopeSentry?style=social) | 分布式网络安全扫描平台，支持资产测绘、漏洞检测、子域名接管等多模块扫描任务。 |
 | [pearl](https://github.com/pearl-research-labs/pearl) | ![Stars](https://img.shields.io/github/stars/pearl-research-labs/pearl?style=social) | Pearl是基于实用工作量证明协议的L1区块链，通过矩阵乘法副产物完成挖矿。 |
 | [TypeScript](https://github.com/microsoft/TypeScript) | ![Stars](https://img.shields.io/github/stars/microsoft/TypeScript?style=social) | TypeScript是JavaScript超集，为大型应用提供类型检查并编译为JavaScript。 |
+| [imozuru](https://github.com/MaryCache/imozuru) | ![Stars](https://img.shields.io/github/stars/MaryCache/imozuru?style=social) | 芋づる式に掘るClaude Codeの調査スキル。一次出典を厳密に追跡し、AIの判断を強化する。 |
+| [basalt](https://github.com/jesdga95/basalt) | ![Stars](https://img.shields.io/github/stars/jesdga95/basalt?style=social) | 本地LLM推理引擎，支持Blackwell显卡，提供OpenAI兼容API与多模型及多模态功能 |
 | [zlib](https://github.com/heartleo/zlib) | ![Stars](https://img.shields.io/github/stars/heartleo/zlib?style=social) | Z-Library 命令行工具，支持搜索、下载书籍并发送到 Kindle，可集成 AI Agent。 |
 | [API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) | ![Stars](https://img.shields.io/github/stars/shieldfy/API-Security-Checklist?style=social) | API安全最佳实践清单，涵盖认证、授权、输入验证、输出处理及监控等安全措施。 |
 | [ccxt](https://github.com/ccxt/ccxt) | ![Stars](https://img.shields.io/github/stars/ccxt/ccxt?style=social) | CCXT是统一的加密货币交易库，支持100+交易所的行情获取与自动交易。 |

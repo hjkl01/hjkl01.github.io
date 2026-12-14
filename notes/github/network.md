@@ -7,12 +7,13 @@ sidebar_label: network
 
 # network
 
-本分类共 **36** 个项目。
+本分类共 **37** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [usque-app](https://github.com/GeorgeXie2333/usque-app) | ![Stars](https://img.shields.io/github/stars/GeorgeXie2333/usque-app?style=social) | Usque是跨平台WARP非官方客户端，实现VPN、代理及路由功能，支持链式代理与加密DNS。 |
 | [mieru](https://github.com/enfein/mieru) | ![Stars](https://img.shields.io/github/stars/enfein/mieru?style=social) | mieru是一款安全抗检测的Socks5/HTTP/HTTPS网络代理服务软件。 |
 | [ntopng](https://github.com/ntop/ntopng) | ![Stars](https://img.shields.io/github/stars/ntop/ntopng?style=social) | 基于Web的网络流量监控工具，实时分析网络流量与连接状态。 |
 | [MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN) | ![Stars](https://img.shields.io/github/stars/masterking32/MasterDnsVPN?style=social) | 通过DNS隧道传输TCP流量，实现抗审查VPN连接。 |

@@ -7,7 +7,7 @@ sidebar_label: desktop
 
 # desktop
 
-本分类共 **23** 个项目。
+本分类共 **24** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -36,3 +36,4 @@ sidebar_label: desktop
 | [snow-shot](https://github.com/mg-chao/snow-shot) | ![Stars](https://img.shields.io/github/stars/mg-chao/snow-shot?style=social) | 开源跨平台截图录屏工具，支持区域截取、本地OCR、图片批注及屏幕录制。 |
 | [oink](https://github.com/oinkvm/oink) | ![Stars](https://img.shields.io/github/stars/oinkvm/oink?style=social) | Oink构建Windows与Mac间的对等共享网络，让任一设备控制其他设备，支持剪贴板同步、音频共享及自动发现，流量默认加密。 |
 | [pikvm](https://github.com/pikvm/pikvm) | ![Stars](https://img.shields.io/github/stars/pikvm/pikvm?style=social) | PiKVM是基于树莓派的开源IP-KVM方案，实现服务器远程键鼠、视频、电源管理及虚拟光驱启动。 |
+| [tailremote](https://github.com/LewisOrton/tailremote) | ![Stars](https://img.shields.io/github/stars/LewisOrton/tailremote?style=social) | TailRemote是0.5MB原生远程桌面，基于Tailscale实现超低延迟P2P屏幕共享，支持硬件HEVC编码。 |

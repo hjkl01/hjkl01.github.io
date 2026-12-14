@@ -7,12 +7,13 @@ sidebar_label: team
 
 # team
 
-本分类共 **13** 个项目。
+本分类共 **14** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [infisical](https://github.com/Infisical/infisical) | ![Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social) | 开源安全基础设施平台，统一管理密钥、证书、权限及AI代理访问，防范泄露。 |
 | [fizzy](https://github.com/basecamp/fizzy) | ![Stars](https://img.shields.io/github/stars/basecamp/fizzy?style=social) | 可自托管的看板追踪工具，用于管理问题与创意。 |
 | [overleaf](https://github.com/overleaf/overleaf) | ![Stars](https://img.shields.io/github/stars/overleaf/overleaf?style=social) | 开源在线实时协作 LaTeX 编辑器，支持多人协同编译与编辑文档。 |
 | [planka](https://github.com/plankanban/planka) | ![Stars](https://img.shields.io/github/stars/plankanban/planka?style=social) | 协作式看板工具，支持实时同步、Markdown 编辑与多通知渠道。 |
