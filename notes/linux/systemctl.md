@@ -6,24 +6,36 @@
 # ~/.config/systemd/user/aionui.service
 [Unit]
 Description=AionUi Desktop Application
+# After=network-online.target
+# Wants=network-online.target
 After=graphical-session.target
 
 [Service]
 Type=simple
-Environment="PI_WEB_ALLOWED_HOSTS=example.com"
+Type=simple
+User=username
+Group=username
+# Environment="PI_WEB_ALLOWED_HOSTS=example.com"
+# EnvironmentFile=-/home/username/project/backend/.env
 # 👇 修改为你的实际安装路径
-ExecStart=/home/user/github/aionui-web/aionui-web
+ExecStart=/home/username/github/aionui-web/aionui-web
 # ExecStart=/usr/bin/zsh -lic 'exec npx @deepseek-ai/dsh web'
 Restart=on-failure
 RestartSec=5
 
+# 加固：根文件系统只读挂载，仅 journald 留日志
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+
 [Install]
-WantedBy=default.target
+# WantedBy=default.target
+WantedBy=multi-user.target
 ```
 
-
-
 ```shell
+# sudo install -m 644 deploy/aionui.service /etc/systemd/system/
 cp aionui.service ~/.config/systemd/user/aionui.service
 systemctl --user daemon-reload
 systemctl --user enable --now aionui
