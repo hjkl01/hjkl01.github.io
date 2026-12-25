@@ -7,7 +7,7 @@ sidebar_label: ai_app
 
 # ai_app
 
-本分类共 **61** 个项目。
+本分类共 **66** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -20,13 +20,18 @@ sidebar_label: ai_app
 | [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ![Stars](https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=social) | OpenSandbox为AI应用提供隔离沙箱环境，支持代码执行、命令运行、文件管理及浏览器操作，可在Docker和Kubernetes上统一部署。 |
 | [ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | ![Stars](https://img.shields.io/github/stars/Renhuai123/ziwei-doushu?style=social) | 开源紫微斗数排盘引擎与解读数据集，提供完整排盘算法、古籍数据及百万级命盘解读，支持传统命理分析。 |
 | [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) | ![Stars](https://img.shields.io/github/stars/slavakurilyak/awesome-ai-agents?style=social) | 开源AI代理项目目录，按类别分类收录，展示星标数、增长趋势和项目描述。 |
+| [harness2](https://github.com/google-research/harness2) | ![Stars](https://img.shields.io/github/stars/google-research/harness2?style=social) | 递归智能体框架，优化外围系统，提升未知任务表现 |
 | [icm-architect](https://github.com/RinDig/icm-architect) | ![Stars](https://img.shields.io/github/stars/RinDig/icm-architect?style=social) | 将流程或问题转化为可解释的ICM工作区，用文件夹结构替代多智能体编排代码，实现智能体协作。 |
 | [FounderOS](https://github.com/Bennettxai/FounderOS) | ![Stars](https://img.shields.io/github/stars/Bennettxai/FounderOS?style=social) | 单人公司操作系统，通过AI助手整合通信、客户漏斗、财务等模块，一键管理企业运营。 |
 | [hindsight](https://github.com/hindsightai/hindsight) | ![Stars](https://img.shields.io/github/stars/hindsightai/hindsight?style=social) | 为AI智能体提供长期记忆系统，支持存储、检索与反思，使其能持续学习而非仅记忆。 |
+| [tstack](https://github.com/t3dotgg/tstack) | ![Stars](https://img.shields.io/github/stars/t3dotgg/tstack?style=social) | 提供多模型协作与PR自动化管理技能，用于辅助代码审查、合并及维护等开发流程 |
 | [CodeAF](https://github.com/Agent-Field/CodeAF) | ![Stars](https://img.shields.io/github/stars/Agent-Field/CodeAF?style=social) | CodeAF是开源编码工厂，用多AI模型自动拆分任务、编写测试、合并代码，统一管理所有项目。 |
+| [jcode](https://github.com/1jehuang/jcode) | ![Stars](https://img.shields.io/github/stars/1jehuang/jcode?style=social) | 高性能编程智能体工具，支持多智能体并行、协作与共享后台进程。 |
+| [skydive](https://github.com/skydive-project/skydive) | ![Stars](https://img.shields.io/github/stars/skydive-project/skydive?style=social) | Skydive是开源实时网络拓扑与协议分析器，通过分布式Agent采集信息，帮助理解网络基础设施的运行状态。 |
 | [openui](https://github.com/thesysdev/openui) | ![Stars](https://img.shields.io/github/stars/thesysdev/openui?style=social) | 跨框架生成式UI标准，支持多端流式渲染及聊天集成 |
 | [OpenCLI](https://github.com/jackwener/OpenCLI) | ![Stars](https://img.shields.io/github/stars/jackwener/OpenCLI?style=social) | 通用浏览器自动化命令行工具，支持人类及AI代理通过已登录Chrome操作网站，实现导航、填表、数据提取等任务。 |
 | [engram](https://github.com/Gentleman-Programming/engram) | ![Stars](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=social) | 为AI编程代理提供持久化记忆，解决会话结束后遗忘的问题，支持多种主流编程助手工具。 |
+| [orca](https://github.com/stablyai/orca) | ![Stars](https://img.shields.io/github/stars/stablyai/orca?style=social) | Orca 是 AI 代理编排工具，支持并行运行多个 AI 助手，统一管理代码工作区与终端，并提供跨平台移动端监控。 |
 | [DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | ![Stars](https://img.shields.io/github/stars/esengine/DeepSeek-Reasonix?style=social) | 开源AI编程助手，自动读取代码、编辑文件和运行命令测试，支持多种使用方式。 |
 | [LibreChat](https://github.com/danny-avila/LibreChat) | ![Stars](https://img.shields.io/github/stars/danny-avila/LibreChat?style=social) | LibreChat是一款自托管AI对话平台，聚合多家AI模型，支持Agent管理、代码解释器、图片生成及多模态聊天。 |
 | [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | ![Stars](https://img.shields.io/github/stars/TencentCloud/TencentDB-Agent-Memory?style=social) | 为 AI Agent 团队提供记忆系统，自动提取并复用对话、技能、文档和代码知识，减少重复工作，提升效率。 |

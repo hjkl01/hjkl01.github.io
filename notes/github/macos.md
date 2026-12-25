@@ -7,7 +7,7 @@ sidebar_label: macos
 
 # macos
 
-本分类共 **27** 个项目。
+本分类共 **28** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -40,3 +40,4 @@ sidebar_label: macos
 | [zerobrew](https://github.com/lucasgelfond/zerobrew) | ![Stars](https://img.shields.io/github/stars/lucasgelfond/zerobrew?style=social) | zerobrew 是为 Homebrew 打造的性能优化工具，利用内容寻址存储和 APFS 克隆技术，使包安装速度提升数倍。 |
 | [sill](https://github.com/Saffsanity/sill) | ![Stars](https://img.shields.io/github/stars/Saffsanity/sill?style=social) | 将Mac窗口或桌面以HEVC视频串流至iPhone或iPad，支持触控、键盘等输入，本地直连无服务器。 |
 | [reims-go](https://github.com/Nwflower/reims-go) | ![Stars](https://img.shields.io/github/stars/Nwflower/reims-go?style=social) | 在Windows上运行macOS虚拟机，支持GPU加速、文件共享和即时克隆。 |
+| [iDroid](https://github.com/tiann/iDroid) | ![Stars](https://img.shields.io/github/stars/tiann/iDroid?style=social) | 在Android手机应用内原生运行未修改的iOS系统，无需刷机或ROOT。 |

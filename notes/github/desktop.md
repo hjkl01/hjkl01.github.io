@@ -7,7 +7,7 @@ sidebar_label: desktop
 
 # desktop
 
-本分类共 **24** 个项目。
+本分类共 **25** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -15,7 +15,6 @@ sidebar_label: desktop
 | --- | --- | --- |
 | [15-minute-apps](https://github.com/learnpyqt/15-minute-apps) | ![Stars](https://img.shields.io/github/stars/learnpyqt/15-minute-apps?style=social) | 提供数百个PyQt/PySide GUI示例与可复用组件，助力快速构建Python图形界面应用。 |
 | [Deskflow](https://github.com/Deskflow/Deskflow) | ![Stars](https://img.shields.io/github/stars/Deskflow/Deskflow?style=social) | Deskflow 是开源键鼠共享软件，用一台设备的键鼠控制多台电脑，实现跨设备无缝操作。 |
-| [FreeRDP](https://github.com/FreeRDP/FreeRDP) | ![Stars](https://img.shields.io/github/stars/FreeRDP/FreeRDP?style=social) | FreeRDP是开源的远程桌面协议实现，支持跨平台连接远程桌面。 |
 | [Sunshine](https://github.com/LizardByte/Sunshine) | ![Stars](https://img.shields.io/github/stars/LizardByte/Sunshine?style=social) | 自托管游戏串流服务端，支持多平台GPU硬件编码，为Moonlight客户端提供低延迟云游戏串流能力。 |
 | [crossdesk](https://github.com/kunkundi/crossdesk) | ![Stars](https://img.shields.io/github/stars/kunkundi/crossdesk?style=social) | 跨平台远程桌面工具，支持电脑、浏览器和手机互控，提供实时画面、键鼠控制和文件传输。 |
 | [docker-headless-vnc-container](https://github.com/ConSol/docker-headless-vnc-container) | ![Stars](https://img.shields.io/github/stars/ConSol/docker-headless-vnc-container?style=social) | 无头 VNC Docker 容器镜像，支持通过 VNC 或浏览器访问远程桌面。 |
@@ -37,3 +36,5 @@ sidebar_label: desktop
 | [oink](https://github.com/oinkvm/oink) | ![Stars](https://img.shields.io/github/stars/oinkvm/oink?style=social) | Oink构建Windows与Mac间的对等共享网络，让任一设备控制其他设备，支持剪贴板同步、音频共享及自动发现，流量默认加密。 |
 | [pikvm](https://github.com/pikvm/pikvm) | ![Stars](https://img.shields.io/github/stars/pikvm/pikvm?style=social) | PiKVM是基于树莓派的开源IP-KVM方案，实现服务器远程键鼠、视频、电源管理及虚拟光驱启动。 |
 | [tailremote](https://github.com/LewisOrton/tailremote) | ![Stars](https://img.shields.io/github/stars/LewisOrton/tailremote?style=social) | TailRemote是0.5MB原生远程桌面，基于Tailscale实现超低延迟P2P屏幕共享，支持硬件HEVC编码。 |
+| [OpenUU](https://github.com/onekb/OpenUU) | ![Stars](https://img.shields.io/github/stars/onekb/OpenUU?style=social) | 开源远程控制工具，将远程电脑单个应用以独立窗口形式投射到本地桌面，支持跨平台连接。 |
+| [freerdp](https://github.com/freerdp/freerdp) | ![Stars](https://img.shields.io/github/stars/freerdp/freerdp?style=social) | 开源的远程桌面协议（RDP）实现，实现跨平台互操作性 |

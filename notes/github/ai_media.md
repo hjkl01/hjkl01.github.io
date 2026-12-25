@@ -7,7 +7,7 @@ sidebar_label: ai_media
 
 # ai_media
 
-本分类共 **40** 个项目。
+本分类共 **41** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -15,6 +15,7 @@ sidebar_label: ai_media
 | --- | --- | --- |
 | [supoclip](https://github.com/FujiwaraChoki/supoclip) | ![Stars](https://img.shields.io/github/stars/FujiwaraChoki/supoclip?style=social) | 开源AI视频剪辑工具，自动识别长视频高光，生成带字幕和标题的竖屏短视频，支持自托管无水印。 |
 | [ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | ![Stars](https://img.shields.io/github/stars/ace-step/ACE-Step-1.5?style=social) | ACE-Step 是一款高效开源音乐生成模型，可在消费级硬件上快速生成商业级质量音乐，支持精准风格控制与编辑。 |
+| [agnes-video-generator](https://github.com/lcy362/agnes-video-generator) | ![Stars](https://img.shields.io/github/stars/lcy362/agnes-video-generator?style=social) | 免费开源AI视频生成工具，支持文本或图片生成无水印短视频，自带旁白与字幕。 |
 | [Wan2.2](https://github.com/Wan-Video/Wan2.2) | ![Stars](https://img.shields.io/github/stars/Wan-Video/Wan2.2?style=social) | Wan2.2是开源大规模视频生成模型，支持文、图、语音转视频及角色动画，采用混合专家架构提升画质与效率。 |
 | [jasna](https://github.com/Kruk2/jasna) | ![Stars](https://img.shields.io/github/stars/Kruk2/jasna?style=social) | Jasna 是免费 GPU 加速的马赛克恢复工具，支持视频和图像。 |
 | [KittenTTS](https://github.com/KittenML/KittenTTS) | ![Stars](https://img.shields.io/github/stars/KittenML/KittenTTS?style=social) | 开源语音合成库，支持免微调声线克隆、多语言及情感控制，CPU实时运行。 |

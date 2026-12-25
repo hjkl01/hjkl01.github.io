@@ -7,7 +7,7 @@ sidebar_label: ai_api
 
 # ai_api
 
-本分类共 **16** 个项目。
+本分类共 **18** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -17,6 +17,8 @@ sidebar_label: ai_api
 | [mesh-llm](https://github.com/Mesh-LLM/mesh-llm) | ![Stars](https://img.shields.io/github/stars/Mesh-LLM/mesh-llm?style=social) | 跨机器池化GPU，提供OpenAI兼容接口，支持大模型拆分与混合智能体网关 |
 | [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | ![Stars](https://img.shields.io/github/stars/Alishahryar1/free-claude-code?style=social) | 聚合 61 个 AI 模型提供商，为多种编码代理提供低成本、高可用的 AI 编程助手服务。 |
 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | ![Stars](https://img.shields.io/github/stars/router-for-me/CLIProxyAPI?style=social) | 本地代理多账号AI CLI，提供兼容OpenAI等API，支持多模型流式及负载均衡。 |
+| [DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks) | ![Stars](https://img.shields.io/github/stars/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks?style=social) | 该项目通过双机分布式部署，提供兼容OpenAI和Anthropic接口的大模型本地API服务。 |
+| [openai-python](https://github.com/openai/openai-python) | ![Stars](https://img.shields.io/github/stars/openai/openai-python?style=social) | OpenAI 官方 Python 库，提供同步和异步客户端，调用其 REST API 及实时 WebSocket 接口。 |
 | [workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel) | ![Stars](https://img.shields.io/github/stars/misakano7545/workbuddy2api-panel?style=social) | 将腾讯账号转为OpenAI兼容API网关，支持多账号池、熔断、媒体生成及Web面板。 |
 | [opencode2api](https://github.com/jasonxu114514/opencode2api) | ![Stars](https://img.shields.io/github/stars/jasonxu114514/opencode2api?style=social) | OpenCode 网关服务，将 Zen/Go 平台协议转换为标准推理 API，支持免费模型访问。 |
 | [agentmesh](https://github.com/google/agentmesh) | ![Stars](https://img.shields.io/github/stars/google/agentmesh?style=social) | AI 代理私有网络，实现工具发布、发现、调用与身份验证，支持安全跨代理通信。 |

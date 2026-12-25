@@ -7,14 +7,17 @@ sidebar_label: ai_skills
 
 # ai_skills
 
-本分类共 **50** 个项目。
+本分类共 **53** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | ![Stars](https://img.shields.io/github/stars/Leonxlnx/cinetic?style=social) | Cinetic是为编程智能体提供的运动设计技能，协助其自动撰写脚本、制作动画并剪辑音乐，生成可编辑的短片及源代码。 |
+| [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | ![Stars](https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=social) | Claude Code最佳实践指南，涵盖智能体、命令、技能、工作流及跨模型协作等核心功能与实用技巧。 |
 | [Claude-Red](https://github.com/SnailSploit/Claude-Red) | ![Stars](https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=social) | 为Claude提供78项攻防安全技能，使其按场景加载专业知识，成为上下文感知的红队操作工具。 |
 | [skills](https://github.com/higgsfield-ai/skills) | ![Stars](https://img.shields.io/github/stars/higgsfield-ai/skills?style=social) | 支持AI智能体调用多模态模型生成图视频及品牌资产，提供一键建站部署，满足全流程视觉创意需求。 |
+| [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | ![Stars](https://img.shields.io/github/stars/sickn33/agentic-awesome-skills?style=social) | 聚合三千余种可安装技能，为AI编码代理提供代码审查、数据库迁移等任务的标准化处理流程。 |
 | [cc-skills-golang](https://github.com/samber/cc-skills-golang) | ![Stars](https://img.shields.io/github/stars/samber/cc-skills-golang?style=social) | 为AI编程助手提供Go语言专项技能集，覆盖风格、测试及性能，助其按需加载专业知识，提升开发质量。 |
 | [claude-code-templates](https://github.com/davila7/claude-code-templates) | ![Stars](https://img.shields.io/github/stars/davila7/claude-code-templates?style=social) | 开源组件目录，一键安装Claude Code技能、代理及命令，支持搜索与组合配置。 |
 | [skills](https://github.com/scenario-labs/skills) | ![Stars](https://img.shields.io/github/stars/scenario-labs/skills?style=social) | 教AI编程助手通过Scenario平台生成图像、视频、音频、3D资产等生产级创意内容，并操控主流游戏引擎与DCC软件。 |

@@ -7,7 +7,7 @@ sidebar_label: AI
 
 # AI
 
-本分类共 **489** 个项目。
+本分类共 **490** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -18,6 +18,7 @@ sidebar_label: AI
 | [microduck](https://github.com/pollen-robotics/microduck) | ![Stars](https://img.shields.io/github/stars/pollen-robotics/microduck?style=social) | 基于强化学习的小型双足机器人控制系统，可实现行走、滚动、抓取等功能。 |
 | [x-algorithm](https://github.com/xai-org/x-algorithm) | ![Stars](https://img.shields.io/github/stars/xai-org/x-algorithm?style=social) | X“为你推荐”信息流算法代码库，通过多源检索、Transformer排序及可见性过滤，决定用户可见及排序的帖子。 |
 | [xerj](https://github.com/xerj-org/xerj) | ![Stars](https://img.shields.io/github/stars/xerj-org/xerj?style=social) | XERJ是一个本地AI搜索引擎，可自动索引任意文件夹，帮助编码智能体精准检索代码并大幅减少Token消耗。 |
+| [3FS](https://github.com/deepseek-ai/3FS) | ![Stars](https://img.shields.io/github/stars/deepseek-ai/3FS?style=social) | 3FS是高性能分布式文件系统，利用SSD与RDMA，解决AI训练与推理存储难题，支持强一致与高吞吐。 |
 | [agent-desktop](https://github.com/vercel-labs/agent-desktop) | ![Stars](https://img.shields.io/github/stars/vercel-labs/agent-desktop?style=social) | 通过系统辅助功能树让AI智能体跨平台查看并操作桌面应用。 |
 | [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | ![Stars](https://img.shields.io/github/stars/aws/agent-toolkit-for-aws?style=social) | 为AI编码代理提供AWS工具、技能与护栏，助其在AWS上构建、部署及管理应用。 |
 | [uzu](https://github.com/trymirai/uzu) | ![Stars](https://img.shields.io/github/stars/trymirai/uzu?style=social) | 高性能AI推理引擎，支持本地部署，实现零延迟、数据隐私保护和零推理成本。 |
@@ -38,6 +39,7 @@ sidebar_label: AI
 | [openworker](https://github.com/andrewyng/openworker) | ![Stars](https://img.shields.io/github/stars/andrewyng/openworker?style=social) | 桌面AI助手与Harness SDK，本地运行任务并支持权限管控及沙箱安全。 |
 | [thinkrail](https://github.com/JetBrains/thinkrail) | ![Stars](https://img.shields.io/github/stars/JetBrains/thinkrail?style=social) | ThinkRail是智能IDE，基于编码代理，提供隔离工作区、规范管理、技能扩展，助力高效并行开发与项目知识沉淀。 |
 | [AntigravityManager](https://github.com/Draculabo/AntigravityManager) | ![Stars](https://img.shields.io/github/stars/Draculabo/AntigravityManager?style=social) | Antigravity Manager 是一款专业多账号管理工具，用于批量管理 Google Gemini 和 Claude AI 账号，支持智能自动切换、实时配额监控及本地 API 代理服务。 |
+| [garak](https://github.com/NVIDIA/garak) | ![Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social) | garak是LLM漏洞扫描器，通过探针和检测器评估AI应用的安全风险，如提示注入和越狱。 |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | ![Stars](https://img.shields.io/github/stars/AstrBotDevs/AstrBot?style=social) | 开源一站式AI聊天机器人平台，集成多平台IM，支持大模型对话、Agent、插件扩展和知识库。 |
 | [Awesome-ML-SYS-Tutorial](https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial) | ![Stars](https://img.shields.io/github/stars/zhaochenyang20/Awesome-ML-SYS-Tutorial?style=social) | 机器学习系统学习笔记，聚焦RL基础设施与推理系统，构建正确基础以确保算法结论可靠。 |
 | [Decepticon](https://github.com/BitterSecurity/Decepticon) | ![Stars](https://img.shields.io/github/stars/BitterSecurity/Decepticon?style=social) | 自动红队代理，执行侦察到C2的完整攻击链，实现自主渗透测试与红队演练。 |
@@ -290,7 +292,6 @@ sidebar_label: AI
 | [opencode-openai-codex-auth](https://github.com/numman-ali/opencode-openai-codex-auth) | ![Stars](https://img.shields.io/github/stars/numman-ali/opencode-openai-codex-auth?style=social) | OpenCode插件，通过ChatGPT OAuth使用GPT-5.x和Codex模型，一键安装 |
 | [openevolve](https://github.com/codelion/openevolve) | ![Stars](https://img.shields.io/github/stars/codelion/openevolve?style=social) | 基于LLM和进化算法的自动化代码优化与算法发现工具 |
 | [openfang](https://github.com/RightNow-AI/openfang) | ![Stars](https://img.shields.io/github/stars/RightNow-AI/openfang?style=social) | Rust 构建的开源 Agent OS，通过自主 Hands 自动执行后台任务。 |
-| [orca](https://github.com/stablyai/orca) | ![Stars](https://img.shields.io/github/stars/stablyai/orca?style=social) | Orca 是 AI 代理编排工具，支持并行运行多个 AI 助手，统一管理代码工作区与终端，并提供跨平台移动端监控。 |
 | [ossie](https://github.com/apache/ossie) | ![Stars](https://img.shields.io/github/stars/apache/ossie?style=social) | 标准化语义模型规范，实现数据、AI 与 BI 工具间的跨平台互操作，消除定义不一致问题。 |
 | [ouroboros](https://github.com/Q00/ouroboros) | ![Stars](https://img.shields.io/github/stars/Q00/ouroboros?style=social) | Ouroboros 是面向 AI 编程的 Agent OS，通过苏格拉底式访谈澄清模糊需求，生成不可变规格，驱动代码执行与多阶段自动验证，实现可复现的自进化编程工作流。 |
 | [outlines](https://github.com/dottxt-ai/outlines) | ![Stars](https://img.shields.io/github/stars/dottxt-ai/outlines?style=social) | Outlines保证LLM生成时输出结构化内容，解决输出不可预测问题。 |

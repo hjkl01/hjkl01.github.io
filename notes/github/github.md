@@ -7,7 +7,7 @@ sidebar_label: github
 
 # github
 
-本分类共 **289** 个项目。
+本分类共 **290** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -27,6 +27,7 @@ sidebar_label: github
 | [mujoco](https://github.com/google-deepmind/mujoco) | ![Stars](https://img.shields.io/github/stars/google-deepmind/mujoco?style=social) | MuJoCo是通用物理引擎，快速精准模拟关节结构与接触，助力机器人和机器学习研究。 |
 | [Hyprland](https://github.com/hyprwm/Hyprland) | ![Stars](https://img.shields.io/github/stars/hyprwm/Hyprland?style=social) | Hyprland是动态平铺Wayland合成器，独立实现且高度可定制，支持丰富视觉效果、插件及多种窗口布局，提升桌面体验。 |
 | [trivy](https://github.com/aquasecurity/trivy) | ![Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social) | Trivy是一款全面通用的安全扫描工具，可扫描容器镜像、文件系统、Git仓库、虚拟机和K8s，检测漏洞、SBOM、配置问题、敏感信息和许可证。 |
+| [localthings](https://github.com/mbillow/localthings) | ![Stars](https://img.shields.io/github/stars/mbillow/localthings?style=social) | LocalThings通过本地网络直连三星家电，无需云端即可在Home Assistant中控制其状态并读取传感器。 |
 | [LoopForge](https://github.com/Tencent/LoopForge) | ![Stars](https://img.shields.io/github/stars/Tencent/LoopForge?style=social) | LoopForge是托管编码智能体工作区，通过SOP和沙箱实现可重复的软件交付与审批。 |
 | [ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | ![Stars](https://img.shields.io/github/stars/Autumn-27/ScopeSentry?style=social) | 分布式网络安全扫描平台，支持资产测绘、漏洞检测、子域名接管等多模块扫描任务。 |
 | [pearl](https://github.com/pearl-research-labs/pearl) | ![Stars](https://img.shields.io/github/stars/pearl-research-labs/pearl?style=social) | Pearl是基于实用工作量证明协议的L1区块链，通过矩阵乘法副产物完成挖矿。 |
