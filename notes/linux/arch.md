@@ -4,7 +4,6 @@ sidebar_position: 1
 
 # arch
 
-
 ### 我的配置
 
 > https://github.com/hjkl01/dotfiles
@@ -14,6 +13,7 @@ sidebar_position: 1
 - [archlinux](https://github.com/archlinux/archinstall) [link2](https://github.com/JunkFood02/Arch-Linux-Installation-Guide)
 
 ### 常用工具安装
+
 ```shell
 sudo openssh python3 which bc gcc
 
@@ -33,7 +33,21 @@ station wlan0 show
 station wlan0 connect SSID
 ```
 
-### 安装
+### yay
+
+```shell
+pacman -S --needed git base-devel
+git clone https://aur.archlinux.org/yay-bin.git
+cd yay-bin
+sed -i 's|https://github.com|https://gh.hjkl01.cn/https://github.com|g' PKGBUILD
+makepkg -si
+```
+
+### 手动安装
+
+<details>
+<summary> 详细步骤 </summary>
+
 ```shell
 关闭安全启动以及快速启动
 磁盘分区
@@ -135,15 +149,7 @@ nvim /etc/default/grub
 sudo grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
-### yay
-
-```shell
-pacman -S --needed git base-devel
-git clone https://aur.archlinux.org/yay-bin.git
-cd yay-bin
-sed -i 's|https://github.com|https://gh.hjkl01.cn/https://github.com|g' PKGBUILD
-makepkg -si
-```
+</details>
 
 ### 输入法 [参考](https://github.com/Mark24Code/rime-auto-deploy)
 
@@ -163,6 +169,7 @@ XMODIFIERS=@im=fcitx5
 ```
 
 ### ufw
+
 ```
 sudo pacman --noconfirm -S ufw
 sudo systemctl enable --now ufw.service
@@ -197,7 +204,6 @@ sudo resolvconf -u # 更新DNS
 
 - https://unix.stackexchange.com/questions/723616/how-to-fix-missing-libcrypto-so-1-1
 
-
 ### install on vps
 
 - [从现有_Linux_发行版安装_Arch_Linux](https://wiki.archlinuxcn.org/wiki/%E4%BB%8E%E7%8E%B0%E6%9C%89_Linux_%E5%8F%91%E8%A1%8C%E7%89%88%E5%AE%89%E8%A3%85_Arch_Linux)
@@ -212,4 +218,3 @@ wget https://github.com/hjkl01/hjkl01.github.io/releases/download/vps2arch/vps2a
 sudo sh ./vps2arch
 sync ; reboot -f
 ```
-
