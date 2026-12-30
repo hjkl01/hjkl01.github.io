@@ -17,6 +17,8 @@ asdf install nodejs lts
 # asdf install nodejs latest
 asdf list nodejs
 asdf global nodejs lts
+
+# archlinux openssl 等级太高 安装Python版本： 3.13.18
 ```
 
 ### asdf 安装Python加速
