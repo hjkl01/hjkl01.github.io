@@ -3,14 +3,9 @@
 ### install asdf
 
 ```shell
-git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.10.0
-
-# add following to ~/.zshrc
-# mac
-# . /usr/local/opt/asdf/libexec/asdf.sh
-
-# linux
-. $HOME/.asdf/asdf.sh
+# https://github.com/asdf-vm/asdf/releases
+https://gh.hjkl01.cn/https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-amd64.tar.gz
+tar -xzvf asdf-v0.20.3-linux-amd64.tar.gz
 ```
 
 ### install plugin example
@@ -27,6 +22,7 @@ asdf global nodejs lts
 ### asdf 安装Python加速
 
 # 找到需要安装的[对应版本](https://mirrors.cernet.edu.cn/list/pythonxy) 如3.11.12
+
 ```
 example:
 https://mirrors.ustc.edu.cn/python/3.11.12/Python-3.11.12.tar.xz
