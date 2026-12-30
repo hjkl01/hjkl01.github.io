@@ -7,7 +7,7 @@ sidebar_label: interview
 
 # interview
 
-本分类共 **20** 个项目。
+本分类共 **21** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -33,3 +33,4 @@ sidebar_label: interview
 | [rendercv](https://github.com/rendercv/rendercv) | ![Stars](https://img.shields.io/github/stars/rendercv/rendercv?style=social) | 面向学术和工程师的简历工具，用 YAML 编写内容，自动生成排版专业的 PDF。 |
 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | ![Stars](https://img.shields.io/github/stars/donnemartin/system-design-primer?style=social) | 系统学习大规模分布式架构设计原理，备战技术面试的开源指南。 |
 | [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | ![Stars](https://img.shields.io/github/stars/yangshun/tech-interview-handbook?style=social) | Tech Interview Handbook 是免费的技术面试准备资料库，提供算法刷题、简历优化、行为面试等问题及解决方案。 |
+| [career-ops](https://github.com/career-ops-hq/career-ops) | ![Stars](https://img.shields.io/github/stars/career-ops-hq/career-ops?style=social) | 开源AI求职助手，本地评估职位、定制简历并生成求职文件，最终由用户决策提交。 |

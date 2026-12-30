@@ -7,7 +7,7 @@ sidebar_label: windows
 
 # windows
 
-本分类共 **44** 个项目。
+本分类共 **45** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -57,3 +57,4 @@ sidebar_label: windows
 | [3z9wopt](https://github.com/3z9w/3z9wopt) | ![Stars](https://img.shields.io/github/stars/3z9w/3z9wopt?style=social) | Windows免安装清理优化工具箱，集垃圾清理、系统优化、启动项、驱动、蓝屏分析等十大模块于一体。 |
 | [Argus](https://github.com/Ray-lea/Argus) | ![Stars](https://img.shields.io/github/stars/Ray-lea/Argus?style=social) | Argus是开源Windows任务管理器，用Rust实现，提供进程管理、性能监控、历史回溯及文件占用查找功能。 |
 | [WinRust](https://github.com/Lemxy/WinRust) | ![Stars](https://img.shields.io/github/stars/Lemxy/WinRust?style=social) | WinRust用Rust重写Windows任务栏、资源管理器等核心组件，提供更快、更轻量的原生系统界面，可替换默认Shell。 |
+| [Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | ![Stars](https://img.shields.io/github/stars/krisgfx9/Wireless-Device-Battery-Monitor?style=social) | 在Windows任务栏显示无线鼠标、耳机及游戏手柄等设备的电量，支持低电量提醒、电池历史查看及多语言界面。 |

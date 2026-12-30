@@ -7,7 +7,7 @@ sidebar_label: linux
 
 # linux
 
-本分类共 **26** 个项目。
+本分类共 **27** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -39,3 +39,4 @@ sidebar_label: linux
 | [xxh](https://github.com/xxh/xxh) | ![Stars](https://img.shields.io/github/stars/xxh/xxh?style=social) | xxh通过SSH将便携shell环境带到远程主机，无需root权限。 |
 | [yay](https://github.com/Jguer/yay) | ![Stars](https://img.shields.io/github/stars/Jguer/yay?style=social) | yay是Arch Linux的AUR包管理器，自动解决依赖并构建安装软件包。 |
 | [open-android-dex](https://github.com/dotnetdreamer/open-android-dex) | ![Stars](https://img.shields.io/github/stars/dotnetdreamer/open-android-dex?style=social) | 开源工具，将安卓手机变桌面，支持多窗口、Ubuntu及Docker |
+| [unkernel](https://github.com/pithings/unkernel) | ![Stars](https://img.shields.io/github/stars/pithings/unkernel?style=social) | 将真实Linux内核编译为WebAssembly，支持在浏览器或终端中快速启动aarch64用户空间，无需安装，兼容Alpine和Debian。 |

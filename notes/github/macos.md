@@ -7,7 +7,7 @@ sidebar_label: macos
 
 # macos
 
-本分类共 **28** 个项目。
+本分类共 **29** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -41,3 +41,4 @@ sidebar_label: macos
 | [sill](https://github.com/Saffsanity/sill) | ![Stars](https://img.shields.io/github/stars/Saffsanity/sill?style=social) | 将Mac窗口或桌面以HEVC视频串流至iPhone或iPad，支持触控、键盘等输入，本地直连无服务器。 |
 | [reims-go](https://github.com/Nwflower/reims-go) | ![Stars](https://img.shields.io/github/stars/Nwflower/reims-go?style=social) | 在Windows上运行macOS虚拟机，支持GPU加速、文件共享和即时克隆。 |
 | [iDroid](https://github.com/tiann/iDroid) | ![Stars](https://img.shields.io/github/stars/tiann/iDroid?style=social) | 在Android手机应用内原生运行未修改的iOS系统，无需刷机或ROOT。 |
+| [iosbackup](https://github.com/razeencheng/iosbackup) | ![Stars](https://img.shields.io/github/stars/razeencheng/iosbackup?style=social) | 通过浏览器将iPhone或iPad自动备份到Linux或NAS，支持定时、Wi-Fi及通知。 |

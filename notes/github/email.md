@@ -7,7 +7,7 @@ sidebar_label: email
 
 # email
 
-本分类共 **24** 个项目。
+本分类共 **25** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -37,3 +37,4 @@ sidebar_label: email
 | [mox](https://github.com/mjl-/mox) | ![Stars](https://img.shields.io/github/stars/mjl-/mox?style=social) | Mox是轻量开源邮件服务器，解决自建邮件复杂难维护问题，提供SMTP/IMAP/反垃圾/自动化TLS等核心能力。 |
 | [postal](https://github.com/postalserver/postal) | ![Stars](https://img.shields.io/github/stars/postalserver/postal?style=social) | 开源邮件服务器，用于网站发送邮件，可自托管替代 SendGrid 等服务。 |
 | [stalwart](https://github.com/stalwartlabs/stalwart) | ![Stars](https://img.shields.io/github/stars/stalwartlabs/stalwart?style=social) | Stalwart 是用 Rust 编写的安全可扩展邮件与协作服务器，全面支持 JMAP/IMAP/SMTP/CalDAV/CardDAV/WebDAV 协议。 |
+| [libredesk](https://github.com/abhinavxd/libredesk) | ![Stars](https://img.shields.io/github/stars/abhinavxd/libredesk?style=social) | 开源客服软件，支持邮件、聊天、WhatsApp，单文件部署，含AI助手与知识库。 |

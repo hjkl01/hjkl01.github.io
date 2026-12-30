@@ -7,7 +7,7 @@ sidebar_label: android
 
 # android
 
-本分类共 **31** 个项目。
+本分类共 **33** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -44,3 +44,5 @@ sidebar_label: android
 | [phone-harness](https://github.com/phone-harness/phone-harness) | ![Stars](https://img.shields.io/github/stars/phone-harness/phone-harness?style=social) | 让AI代理操控真机，支持iOS和Android，实现点击、输入及屏幕阅读，无需越狱或安装。 |
 | [nectarlink](https://github.com/thtbee/nectarlink) | ![Stars](https://img.shields.io/github/stars/thtbee/nectarlink?style=social) | Android与PC无缝互联工具，实现通知、消息、文件同步及屏幕镜像，本地加密免云。 |
 | [pinky](https://github.com/DIYgod/pinky) | ![Stars](https://img.shields.io/github/stars/DIYgod/pinky?style=social) | 让AI智能体在人类监督下操作手机，支持审批、接管和记录，实现安全可控的自动化。 |
+| [phonebox](https://github.com/ersinkoc/phonebox) | ![Stars](https://img.shields.io/github/stars/ersinkoc/phonebox?style=social) | 将闲置安卓手机变为电脑桌面面板，显示系统状态、AI会话并实现触控控制，免ROOT且支持多平台。 |
+| [wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) | ![Stars](https://img.shields.io/github/stars/Aditya1404Sal/wasmdroid?style=social) | 在浏览器中运行完整Android系统，支持应用测试、调试及AI代理操控。 |

@@ -7,12 +7,13 @@ sidebar_label: ai_media
 
 # ai_media
 
-本分类共 **41** 个项目。
+本分类共 **43** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | ![Stars](https://img.shields.io/github/stars/Leonxlnx/cinetic?style=social) | Cinetic是为编程智能体提供的运动设计技能，协助其自动撰写脚本、制作动画并剪辑音乐，生成可编辑的短片及源代码。 |
 | [supoclip](https://github.com/FujiwaraChoki/supoclip) | ![Stars](https://img.shields.io/github/stars/FujiwaraChoki/supoclip?style=social) | 开源AI视频剪辑工具，自动识别长视频高光，生成带字幕和标题的竖屏短视频，支持自托管无水印。 |
 | [ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | ![Stars](https://img.shields.io/github/stars/ace-step/ACE-Step-1.5?style=social) | ACE-Step 是一款高效开源音乐生成模型，可在消费级硬件上快速生成商业级质量音乐，支持精准风格控制与编辑。 |
 | [agnes-video-generator](https://github.com/lcy362/agnes-video-generator) | ![Stars](https://img.shields.io/github/stars/lcy362/agnes-video-generator?style=social) | 免费开源AI视频生成工具，支持文本或图片生成无水印短视频，自带旁白与字幕。 |
@@ -54,3 +55,4 @@ sidebar_label: ai_media
 | [rea-video](https://github.com/JuneYaooo/rea-video) | ![Stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=social) | 逐帧分析视频，判定拍摄、AI或代码生成，并提供复刻方案。 |
 | [Easel](https://github.com/ZJU-REAL/Easel) | ![Stars](https://img.shields.io/github/stars/ZJU-REAL/Easel?style=social) | Easel是开源社媒运营助手，实现热点发现、内容创作、多平台发布及数据复盘全链路自动化 |
 | [LiveStream-Agent-Studio](https://github.com/HanyuanWang/LiveStream-Agent-Studio) | ![Stars](https://img.shields.io/github/stars/HanyuanWang/LiveStream-Agent-Studio?style=social) | 面向直播电商团队的本地AI工作台，整合主播发现、拆解、复盘及短视频编导工作流。 |
+| [Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | ![Stars](https://img.shields.io/github/stars/HBAI-Ltd/Toonflow-app?style=social) | 开源AI短剧漫剧视频创作平台，支持无限画布分镜与3D白模预演，按镜头生成视频，可本地部署 |

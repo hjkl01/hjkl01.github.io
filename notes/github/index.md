@@ -7,23 +7,23 @@ sidebar_label: GitHub 项目
 
 # GitHub 项目集
 
-共收录 **2620** 个项目，分为 **59** 个分类。Star 数通过 Shields.io 动态加载。
+共收录 **2636** 个项目，分为 **60** 个分类。Star 数通过 Shields.io 动态加载。
 
 | 分类 | 项目数量 |
 | --- | ---: |
 | [AI](/notes/github/AI) | 490 |
 | [ai_api](/notes/github/ai_api) | 18 |
-| [ai_app](/notes/github/ai_app) | 66 |
+| [ai_app](/notes/github/ai_app) | 69 |
 | [ai_mcp](/notes/github/ai_mcp) | 22 |
-| [ai_media](/notes/github/ai_media) | 41 |
+| [ai_media](/notes/github/ai_media) | 43 |
 | [ai_rag](/notes/github/ai_rag) | 12 |
 | [ai_skills](/notes/github/ai_skills) | 53 |
-| [android](/notes/github/android) | 31 |
+| [android](/notes/github/android) | 33 |
 | [api](/notes/github/api) | 15 |
 | [backup](/notes/github/backup) | 12 |
 | [chat](/notes/github/chat) | 50 |
 | [cloudDrive](/notes/github/cloudDrive) | 16 |
-| [Cloudflare](/notes/github/Cloudflare) | 7 |
+| [Cloudflare](/notes/github/Cloudflare) | 8 |
 | [crawling](/notes/github/crawling) | 62 |
 | [cryptography](/notes/github/cryptography) | 9 |
 | [data](/notes/github/data) | 29 |
@@ -33,7 +33,7 @@ sidebar_label: GitHub 项目
 | [docker](/notes/github/docker) | 63 |
 | [docs](/notes/github/docs) | 6 |
 | [download](/notes/github/download) | 38 |
-| [email](/notes/github/email) | 24 |
+| [email](/notes/github/email) | 25 |
 | [emulators](/notes/github/emulators) | 14 |
 | [games](/notes/github/games) | 49 |
 | [GIS](/notes/github/GIS) | 1 |
@@ -42,15 +42,16 @@ sidebar_label: GitHub 项目
 | [go](/notes/github/go) | 45 |
 | [input](/notes/github/input) | 10 |
 | [install](/notes/github/install) | 8 |
-| [interview](/notes/github/interview) | 20 |
+| [interview](/notes/github/interview) | 21 |
 | [kubernetes](/notes/github/kubernetes) | 37 |
-| [linux](/notes/github/linux) | 26 |
+| [learn](/notes/github/learn) | 2 |
+| [linux](/notes/github/linux) | 27 |
 | [log](/notes/github/log) | 4 |
-| [macos](/notes/github/macos) | 28 |
+| [macos](/notes/github/macos) | 29 |
 | [markdown](/notes/github/markdown) | 4 |
 | [media](/notes/github/media) | 56 |
 | [monitoring](/notes/github/monitoring) | 46 |
-| [music](/notes/github/music) | 11 |
+| [music](/notes/github/music) | 12 |
 | [neovim](/notes/github/neovim) | 110 |
 | [network](/notes/github/network) | 37 |
 | [nginx](/notes/github/nginx) | 16 |
@@ -69,4 +70,4 @@ sidebar_label: GitHub 项目
 | [translation](/notes/github/translation) | 3 |
 | [tv](/notes/github/tv) | 13 |
 | [web](/notes/github/web) | 30 |
-| [windows](/notes/github/windows) | 44 |
+| [windows](/notes/github/windows) | 45 |

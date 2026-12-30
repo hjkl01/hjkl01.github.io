@@ -7,7 +7,7 @@ sidebar_label: Cloudflare
 
 # Cloudflare
 
-本分类共 **7** 个项目。
+本分类共 **8** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -20,3 +20,4 @@ sidebar_label: Cloudflare
 | [cfnew](https://github.com/byJoey/cfnew) | ![Stars](https://img.shields.io/github/stars/byJoey/cfnew?style=social) | Cloudflare多协议代理工具，支持优选IP、图形化管理与多客户端适配 |
 | [cloudflared](https://github.com/cloudflare/cloudflared) | ![Stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social) | cloudflared 是 Cloudflare Tunnel 客户端，将 Cloudflare 流量安全代理到内部源站，无需开放防火墙端口。 |
 | [vibesdk](https://github.com/cloudflare/vibesdk) | ![Stars](https://img.shields.io/github/stars/cloudflare/vibesdk?style=social) | VibeSDK是Cloudflare上的开源AI编程代理平台，通过对话式交互完成全栈应用的代码生成、实时预览和一键部署。 |
+| [OpenFlare](https://github.com/Rain-kl/OpenFlare) | ![Stars](https://img.shields.io/github/stars/Rain-kl/OpenFlare?style=social) | 开源CDN平台，提供分布式缓存、智能DNS、边缘WAF、加密隧道、静态页面托管及自动证书管理。 |

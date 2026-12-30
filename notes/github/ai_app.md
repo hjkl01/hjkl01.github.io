@@ -7,7 +7,7 @@ sidebar_label: ai_app
 
 # ai_app
 
-本分类共 **66** 个项目。
+本分类共 **69** 个项目。
 
 [返回 GitHub 项目分类目录](/notes/github)
 
@@ -79,3 +79,6 @@ sidebar_label: ai_app
 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ![Stars](https://img.shields.io/github/stars/ccch1mneyyy/dsh-Go?style=social) | 手机端 DeepSeek Harness 客户端，支持本机运行、远程连接、手机操控及对话分享。 |
 | [qm](https://github.com/yc-software/qm) | ![Stars](https://img.shields.io/github/stars/yc-software/qm?style=social) | 团队级AI代理框架，在Slack与Web提供隔离工作区、持久内存与自动化任务，支持自选模型及自有云部署。 |
 | [paseo](https://github.com/getpaseo/paseo) | ![Stars](https://img.shields.io/github/stars/getpaseo/paseo?style=social) | 统一多智能体开发环境，支持并行代理、多端协作及内置编排工作流。 |
+| [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ![Stars](https://img.shields.io/github/stars/pierridotite/mobile-agent-testers?style=social) | 多角色AI并行测试移动端应用，自动发现界面问题并生成报告。 |
+| [NOCA](https://github.com/NVIDIA/NOCA) | ![Stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=social) | NOCA是NVIDIA的安全计算机操作智能体工具包，可跨桌面、浏览器和终端执行任务，供研究人员实验与评估。 |
+| [Pagekin](https://github.com/EthanYoQ/Pagekin) | ![Stars](https://img.shields.io/github/stars/EthanYoQ/Pagekin?style=social) | 书童是开源AI长篇写作软件，作者主导创作，AI辅助管理人物状态、伏笔与章节，支持本地运行。 |

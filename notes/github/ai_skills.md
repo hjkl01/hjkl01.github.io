@@ -13,7 +13,6 @@ sidebar_label: ai_skills
 
 | 项目 | Stars | 简介 |
 | --- | --- | --- |
-| [cinetic](https://github.com/Leonxlnx/cinetic) | ![Stars](https://img.shields.io/github/stars/Leonxlnx/cinetic?style=social) | Cinetic是为编程智能体提供的运动设计技能，协助其自动撰写脚本、制作动画并剪辑音乐，生成可编辑的短片及源代码。 |
 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | ![Stars](https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=social) | Claude Code最佳实践指南，涵盖智能体、命令、技能、工作流及跨模型协作等核心功能与实用技巧。 |
 | [Claude-Red](https://github.com/SnailSploit/Claude-Red) | ![Stars](https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=social) | 为Claude提供78项攻防安全技能，使其按场景加载专业知识，成为上下文感知的红队操作工具。 |
 | [skills](https://github.com/higgsfield-ai/skills) | ![Stars](https://img.shields.io/github/stars/higgsfield-ai/skills?style=social) | 支持AI智能体调用多模态模型生成图视频及品牌资产，提供一键建站部署，满足全流程视觉创意需求。 |
@@ -66,3 +65,4 @@ sidebar_label: ai_skills
 | [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | ![Stars](https://img.shields.io/github/stars/EveryInc/compound-engineering-plugin?style=social) | 为 AI 编程代理提供技能，通过规划、执行与审查循环沉淀知识，让后续工作更轻松。 |
 | [shuohao-skills](https://github.com/eternityspring/shuohao-skills) | ![Stars](https://img.shields.io/github/stars/eternityspring/shuohao-skills?style=social) | 小说改编短剧全流程工具，含分镜与角色图 |
 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | ![Stars](https://img.shields.io/github/stars/Donchitos/Claude-Code-Game-Studios?style=social) | 将单个AI会话转化为游戏开发工作室，通过49个智能体协同协作，规范流程并保障质量。 |
+| [unslop](https://github.com/heydamir/unslop) | ![Stars](https://img.shields.io/github/stars/heydamir/unslop?style=social) | unslop 是 AI 代码助手技能，用于识别并修复 AI 生成的丑陋界面，赋予其独特设计风格。 |
