@@ -31,6 +31,17 @@ station list
 station wlan0 scan
 station wlan0 show
 station wlan0 connect SSID
+
+# nmcli
+sudo pacman -Syu
+sudo pacman -S networkmanager wpa_supplicant iw linux-firmware
+sudo systemctl enable --now NetworkManager
+# 可选：禁用冲突的 dhcpcd 自动服务
+sudo systemctl disable --now dhcpcd
+
+nmcli device wifi connect "SSID" password "密码"
+# 隐藏网络：
+nmcli device wifi connect "SSID" password "密码" hidden yes
 ```
 
 ### yay
